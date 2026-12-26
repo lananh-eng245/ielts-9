@@ -4,7 +4,11 @@ Web luyện IELTS cho người Việt, mục tiêu 8.0 đến 9.0. Phần Speaki
 
 Trang web: https://lananh-eng245.github.io/ielts-9/
 
-- `data/units-*.js`: 33 unit, 396 cụm từ, bài sửa lỗi, nói lại ý, họ từ, câu hỏi
+- `data/units-*.js`: 36 unit, 432 cụm từ, bài sửa lỗi, nói lại ý, họ từ, câu hỏi
+- `data/advanced.js`: câu ví dụ mức band 8 đến 9 cho 33 unit đầu
+- `data/upgrade.js`: 40 cặp câu band 6 và band 9
+- `data/coach.js`: lời khuyên của người chấm, tóm từ video
+- `speak.js`, `speech/`: đọc to và chấm từng âm, chạy ngay trên máy người học
 - `data/ideas.js`: 12 bài phát triển ý
 - `data/scripts.js`: script chạy màn hình, 4 mức
 - `data/bank.js`: ngân hàng câu hỏi Part 1, 2, 3
@@ -12,3 +16,5 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `app.js`, `app.css`: giao diện, không cần build
 
 Bài học được viết mới. Tiến độ học lưu trong trình duyệt của từng máy.
+
+Bộ chấm giọng dùng mô hình âm vị zipformer 3M và từ điển phiên âm của dự án [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0), chạy bằng [onnxruntime-web](https://github.com/microsoft/onnxruntime) 1.17.3 (MIT). Điểm là ước lượng độ rõ, không phải band IELTS.
