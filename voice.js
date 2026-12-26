@@ -1,6 +1,7 @@
 /* ---------- giọng đọc nữ có sẵn (thư mục audio/) ----------
    AUDIO là danh sách mã các câu đã có âm thanh. Câu nào chưa có, như cụm bạn tự thêm, thì dùng giọng của máy. */
-const vKey=t=>String(t).toLowerCase().replace(/[‘’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+/* từ lẻ giữ dấu nháy để I'll không lẫn với ill */
+const vKey=t=>String(t).toLowerCase().replace(/[‘’']/g,/\s/.test(String(t).trim())?'':' ').replace(/[^a-z0-9]+/g,' ').trim();
 function vHash(t){const s=vKey(t);let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}
  a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);
  return (4294967296*(2097151&b)+(a>>>0)).toString(36)}
