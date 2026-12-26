@@ -21,4 +21,4 @@ Bài học được viết mới. Tiến độ học lưu trong trình duyệt c
 
 Bộ chấm giọng dùng mô hình âm vị zipformer 3M và từ điển phiên âm của dự án [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0), chạy bằng [onnxruntime-web](https://github.com/microsoft/onnxruntime) 1.17.3 (MIT). Điểm là ước lượng độ rõ, không phải band IELTS.
 
-Giọng đọc trong `audio/` là giọng AI có sẵn (af_heart) của mô hình [Kokoro-82M](https://github.com/hexgrad/kokoro) (Apache 2.0), không phải giọng của một người cụ thể nào.
+Giọng đọc trong `audio/` là giọng AI có sẵn (af_heart) của mô hình [Kokoro-82M](https://github.com/hexgrad/kokoro) (Apache 2.0).

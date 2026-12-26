@@ -264,7 +264,7 @@ let tab='today',openM=null,kf={t:'',f:'all'},scl=0;
 const NAV=[['today','Hôm nay','home'],['path','Lộ trình','map'],['idea','Phát triển ý','bulb'],['talk','Luyện nói','mic'],['topic','Topics','tag'],['bank','Kho cụm','book']];
 function tabTo(t){if(t!=='topic'||tab==='topic'&&!$('play').classList.contains('on'))openT=null;tab=t;if($('play').classList.contains('on'))closePlay();else draw();scrollTo(0,0)}
 function draw(){$('nav').innerHTML=NAV.map(n=>`<button data-tab="${n[0]}" ${tab===n[0]?'aria-current="page"':''}>${ic(n[2])}${n[1]}</button>`).join('');
- $('app').innerHTML=`<header class="top"><div class="brand">${sky()}<div>Sky Nine<small>IELTS Speaking 8.0+</small></div></div><div class="stat" title="Số ngày học liên tiếp">${ic('fire')}${streak()}</div><div class="stat" title="Điểm">${ic('star')}${S.xp}</div><button class="icb" data-set aria-label="Cài đặt">${ic('gear')}</button></header>`+V[tab]();
+ $('app').innerHTML=`<header class="top"><div class="brand">${sky()}<div>Sky Nine<small>IELTS Speaking 8.0+</small><a class="by" href="https://zalo.me/0901359979" target="_blank" rel="noopener">by Allie (0901359979 Zalo)</a></div></div><div class="stat" title="Số ngày học liên tiếp">${ic('fire')}${streak()}</div><div class="stat" title="Điểm">${ic('star')}${S.xp}</div><button class="icb" data-set aria-label="Cài đặt">${ic('gear')}</button></header>`+V[tab]();
  const s=$('kt');if(s)s.oninput=()=>{kf.t=s.value;$('kl').innerHTML=kList()}}
 const V={
  topic(){return topicsPage()},
