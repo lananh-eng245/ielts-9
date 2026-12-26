@@ -261,10 +261,11 @@ function review(){const ps=due().slice(0,20).map(getP).filter(p=>/\{/.test(p.ex)
 
 /* ---------- các trang ---------- */
 let tab='today',openM=null,kf={t:'',f:'all'},scl=0;
+const MAILZ='<a href="mailto:work.lananh@gmail.com">work.lananh@gmail.com</a><a href="https://zalo.me/0901359979" target="_blank" rel="noopener">Zalo: 090 135 9979</a>';
 const NAV=[['today','Hôm nay','home'],['path','Lộ trình','map'],['idea','Phát triển ý','bulb'],['talk','Luyện nói','mic'],['topic','Topics','tag'],['bank','Kho cụm','book']];
 function tabTo(t){if(t!=='topic'||tab==='topic'&&!$('play').classList.contains('on'))openT=null;tab=t;if($('play').classList.contains('on'))closePlay();else draw();scrollTo(0,0)}
 function draw(){$('nav').innerHTML=NAV.map(n=>`<button data-tab="${n[0]}" ${tab===n[0]?'aria-current="page"':''}>${ic(n[2])}${n[1]}</button>`).join('');
- $('app').innerHTML=`<header class="top"><div class="brand">${sky()}<div>Sky Nine<small>IELTS Speaking 8.0+</small><a class="by" href="https://zalo.me/0901359979" target="_blank" rel="noopener">by Allie (0901359979 Zalo)</a></div></div><div class="stat" title="Số ngày học liên tiếp">${ic('fire')}${streak()}</div><div class="stat" title="Điểm">${ic('star')}${S.xp}</div><button class="icb" data-set aria-label="Cài đặt">${ic('gear')}</button></header>`+V[tab]();
+ $('app').innerHTML=`<header class="top"><div class="brand">${sky()}<div>Sky Nine<small>IELTS Speaking 8.0+</small><a class="by" href="https://zalo.me/0901359979" target="_blank" rel="noopener">by Allie (0901359979 Zalo)</a></div></div><div class="stat" title="Số ngày học liên tiếp">${ic('fire')}${streak()}</div><div class="stat" title="Điểm">${ic('star')}${S.xp}</div><button class="icb" data-set aria-label="Cài đặt">${ic('gear')}</button></header>`+V[tab]()+`<footer class="ct"><span>Contact for tutoring:</span>${MAILZ}</footer>`;
  const s=$('kt');if(s)s.oninput=()=>{kf.t=s.value;$('kl').innerHTML=kList()}}
 const V={
  topic(){return topicsPage()},
@@ -311,6 +312,7 @@ function settings(){pickVoice();const ck=(id,t,v)=>`<label class="ck"><input typ
  <div class="f">${ck('sc','Hiện đồng hồ khi nói',S.clock)}${ck('sf','Âm báo đúng sai',S.sfx)}</div>
  <div class="f"><label>Dùng như app và học khi mất mạng</label><button class="btn ghost" data-install>Cách cài lên điện thoại</button><button class="btn ghost" data-dl>Tải sẵn toàn bộ giọng đọc (khoảng 50 MB)</button></div><div class="f"><label>Chuyển tiến độ sang máy khác</label><p class="soft sm">Tiến độ lưu riêng trên từng máy. Chép mã ở máy này rồi dán vào máy kia.</p><button class="btn ghost" id="ex">Chép mã tiến độ</button><textarea id="im" rows="2" placeholder="Dán mã vào đây" aria-label="Mã tiến độ"></textarea><button class="btn ghost" id="ib">Nhập mã, thay tiến độ trên máy này</button></div>
  <p class="soft sm" style="margin-top:16px">Bản ghi âm chỉ nằm trong máy và mất khi đóng trang. Trên máy tính, phần chép lời dùng dịch vụ nhận giọng của trình duyệt, nên âm thanh có thể được gửi tới hãng trình duyệt.</p>
+ <div class="f"><label>Liên hệ học kèm</label><div class="ctb">${MAILZ}</div></div>
  <button class="btn full" id="sx" style="margin-top:18px">Xong</button>`);
  $('sx').onclick=()=>{S.voice=$('sv').value;S.rate=+$('sr').value;S.goal=+$('sg').value;S.theme=$('st').value;document.documentElement.className=S.theme==='dark'||(S.theme==='auto'&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'';S.clock=$('sc').checked;S.sfx=$('sf').checked;save();pickVoice();unmodal();draw()};
  $('ex').onclick=()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify(S)))));
