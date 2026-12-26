@@ -1,0 +1,230 @@
+/* Nội dung bài học. Mỗi unit:
+ items: [cụm, nghĩa, câu ví dụ với {phần cần nhớ}, dịch câu, ghi chú?]
+ fix:   [câu sai, câu đúng, vì sao]
+ para:  [ý gốc, cách nói tốt nhất, lựa chọn dở 1, lựa chọn dở 2, vì sao]
+ fam:   [câu có ___, TỪ GỐC, đáp án]
+ q:     [part, câu hỏi, góc ý ngăn bởi |, bài mẫu?] */
+window.UNITS=[];
+UNITS.push(
+{stage:1,title:"Opinions that sound like you",vi:"Nêu quan điểm tự nhiên",goal:"Mở câu trả lời trong 1 giây mà không cần nghĩ.",
+items:[
+["I'd say ...","tôi cho là ... (nêu ý kiến nhẹ nhàng)","{I'd say} most of my friends prefer texting to calling.","Tôi cho là đa số bạn tôi thích nhắn tin hơn gọi điện.","Mở câu tự nhiên nhất cho Part 1."],
+["for me personally","riêng với cá nhân tôi","{For me personally}, mornings are when I get the most done.","Riêng với tôi, buổi sáng là lúc tôi làm được nhiều việc nhất."],
+["the way I see it","theo cách tôi nhìn nhận","{The way I see it}, exams only measure one kind of intelligence.","Theo cách tôi nhìn nhận, thi cử chỉ đo được một kiểu thông minh."],
+["to be honest","nói thật là","{To be honest}, I've never been that into football.","Nói thật là tôi chưa bao giờ mê bóng đá lắm.","Dùng khi câu trả lời hơi bất ngờ. Đừng mở mọi câu bằng cụm này."],
+["I'm a big believer in","tôi rất tin vào","{I'm a big believer in} learning by doing.","Tôi rất tin vào việc học qua thực hành.","Sau in là danh từ hoặc V-ing."],
+["I'm not really a ... person","tôi không hẳn là người thích ...","{I'm not really a morning person}, so I need two alarms.","Tôi không hẳn là người của buổi sáng, nên tôi cần hai cái báo thức.","Thay được: a cat person, a city person, a gym person."],
+["it depends on","còn tùy vào","{It depends on} who I'm with and how much time we have.","Còn tùy vào việc tôi đi với ai và chúng tôi có bao nhiêu thời gian."],
+["for instance","chẳng hạn","Small things help; {for instance}, I keep my phone in another room.","Những việc nhỏ cũng có ích; chẳng hạn, tôi để điện thoại ở phòng khác."],
+["a case in point is","một ví dụ điển hình là","Old habits die slowly, and {a case in point is} the way we use plastic bags.","Thói quen cũ khó bỏ, và một ví dụ điển hình là cách chúng ta dùng túi ni lông."],
+["what I like most about it is","điều tôi thích nhất ở nó là","{What I like most about it is} the fact that nobody rushes you.","Điều tôi thích nhất ở nó là không ai giục bạn cả.","Câu chẻ: ăn điểm ngữ pháp mà vẫn rất đời thường."],
+["I can't stand","tôi không chịu nổi","{I can't stand} waiting in line for a table.","Tôi không chịu nổi cảnh xếp hàng chờ bàn.","Sau stand là danh từ hoặc V-ing, không phải to V."],
+["I'm torn between","tôi phân vân giữa","{I'm torn between} staying in Hanoi and moving somewhere quieter.","Tôi phân vân giữa việc ở lại Hà Nội và chuyển đến nơi yên tĩnh hơn."]],
+fix:[
+["According to me, online classes are more flexible.","In my opinion, online classes are more flexible.","According to chỉ dùng cho nguồn khác (according to the news), không dùng cho chính mình."],
+["I am agree with that idea.","I agree with that idea.","Agree là động từ, không cần am."],
+["I very like Vietnamese coffee.","I really like Vietnamese coffee.","Very không đứng trước động từ. Dùng really."],
+["I'm really enjoy living near the sea.","I really enjoy living near the sea.","Enjoy là động từ chính, không thêm am. Sau enjoy là V-ing."],
+["Although it's expensive, but I still buy it.","Although it's expensive, I still buy it.","Although và but không đi cùng nhau trong một câu."]],
+para:[
+["I think reading is good.","I'd say reading is one of the best ways to switch off.","I opine that reading is exceedingly beneficial.","Reading is good because it is very good for me.","Câu 1 vừa tự nhiên vừa có ý cụ thể. Opine nghe như văn bản pháp lý."],
+["I don't like crowds.","I'm not really a crowd person, to be honest.","I possess an aversion to multitudes.","I am hating the crowds so much.","Nói đời thường, có sắc thái. Hate là động từ trạng thái, thường không chia V-ing."],
+["I can't choose between tea and coffee.","I'm torn between tea and coffee.","I am in a dilemma of tea and coffee.","I'm torn from tea and coffee.","Giới từ đúng là between ... and."],
+["In my opinion, practice is important.","I'm a big believer in practice.","I am strongly believing practice.","Practice is of paramount importance to one.","Believe in + N/V-ing. Of paramount importance quá trang trọng cho Part 1."]],
+fam:[
+["I have pretty strong ___ on this topic.","OPINION","opinions"],
+["She gave a very ___ argument, so I changed my mind.","PERSUADE","persuasive"],
+["My personal ___ is for something quieter.","PREFER","preference"],
+["That's a ___ question, so let me think.","CHALLENGE","challenging"],
+["There's a general ___ that city life is better.","BELIEVE","belief"]],
+q:[
+[1,"Do you prefer mornings or evenings?","năng lượng lúc nào cao|một thói quen cụ thể|ngoại lệ cuối tuần","I'd say mornings, although I'm not naturally a morning person. For me personally, it's the only time of day when nobody needs anything from me, so I make a coffee, sit on the balcony and plan my day. At weekends it's a different story, though. I'll happily sleep in until nine."],
+[1,"Is there anything you really can't stand?","một phiền toái nhỏ hằng ngày|vì sao khó chịu|cách bạn né nó"],
+[1,"What do you like most about your hometown?","một chi tiết cảm giác (mùi, tiếng)|con người|điều đã thay đổi"],
+[3,"Why do people often change their opinions as they get older?","trải nghiệm mới|trách nhiệm (con cái, tiền)|ví dụ từ bố mẹ bạn"]]},
+
+{stage:1,title:"Buying time and recovering",vi:"Câu giờ và tự sửa lỗi",goal:"Không bao giờ im lặng, kể cả khi bí ý.",
+items:[
+["let me think for a second","để tôi nghĩ một chút","Hmm, {let me think for a second}. I suppose it was last summer.","Hmm, để tôi nghĩ một chút. Chắc là hè năm ngoái."],
+["that's a tricky one","câu này khó đấy","{That's a tricky one}, because I like both for different reasons.","Câu này khó đấy, vì tôi thích cả hai theo những lý do khác nhau."],
+["I've never really thought about it","tôi chưa bao giờ thật sự nghĩ về điều đó","{I've never really thought about it}, but I guess I'm drawn to blue.","Tôi chưa bao giờ thật sự nghĩ về điều đó, nhưng chắc là tôi bị cuốn hút bởi màu xanh.","Nói xong phải trả lời ngay bằng but I guess ..."],
+["off the top of my head","nghĩ nhanh trong đầu thì","{Off the top of my head}, I can name three cafes on my street.","Nghĩ nhanh trong đầu thì tôi kể được ba quán cà phê trên phố nhà tôi."],
+["what I mean is","ý tôi là","It's a loud city. {What I mean is}, there's always something going on.","Thành phố này ồn. Ý tôi là lúc nào cũng có chuyện gì đó diễn ra."],
+["let me rephrase that","để tôi diễn đạt lại","She's strict. Actually, {let me rephrase that}: she has high standards.","Cô ấy nghiêm khắc. Thật ra để tôi diễn đạt lại: cô ấy có tiêu chuẩn cao."],
+["to some extent","ở một mức độ nào đó","I agree with that {to some extent}, but it's not the whole story.","Tôi đồng ý với điều đó ở một mức độ nào đó, nhưng chưa phải tất cả."],
+["I suppose you could say","có lẽ có thể nói là","{I suppose you could say} we're a fairly traditional family.","Có lẽ có thể nói nhà tôi là một gia đình khá truyền thống."],
+["as far as I know","theo tôi biết","{As far as I know}, the metro line opened quite recently.","Theo tôi biết thì tuyến metro mới mở khá gần đây.","Dùng khi không chắc về dữ kiện. Giám khảo không chấm kiến thức."],
+["it's on the tip of my tongue","tôi sắp nhớ ra rồi (từ ở đầu lưỡi)","The dish is called ... oh, {it's on the tip of my tongue}. It's a kind of rice cake.","Món đó tên là ... ôi, tôi sắp nhớ ra rồi. Nó là một loại bánh gạo.","Quên từ thì mô tả ngay sau đó: a kind of, something you use to."],
+["or rather","hay đúng hơn là","I live with my parents, {or rather}, they live with me.","Tôi sống với bố mẹ, hay đúng hơn là họ sống với tôi.","Sửa lỗi mượt nhất, chỉ hai từ."],
+["could you say that again","bạn nói lại được không","Sorry, {could you say that again}? I missed the last part.","Xin lỗi, bạn nói lại được không? Tôi lỡ mất phần cuối.","Hỏi lại một, hai lần không bị trừ điểm nếu hỏi trôi chảy."]],
+fix:[
+["Can you repeat again the question?","Could you repeat the question?","Repeat đã có nghĩa là lặp lại, không cần again."],
+["As I know, it was built in the 1900s.","As far as I know, it was built in the 1900s.","As I know dịch thẳng từ theo tôi biết. Cụm đúng là as far as I know."],
+["Let me to think about that.","Let me think about that.","Let + O + động từ nguyên thể không to."],
+["I didn't never think about it.","I never thought about it.","Hai lần phủ định. Chỉ dùng một."],
+["In some extent, I agree.","To some extent, I agree.","Cụm cố định: to some extent."]],
+para:[
+["I don't know.","I'm not entirely sure, but if I had to guess, I'd say it's about cost.","I lack the requisite knowledge.","I have no idea about.","Thừa nhận không chắc rồi vẫn đưa ra ý: đó là sự trôi chảy."],
+["Wait, I said it wrong.","Sorry, let me rephrase that.","I shall rectify my utterance.","Sorry, I said a wrong.","Tự sửa ngắn gọn rồi đi tiếp. Band 9 vẫn có tự sửa lỗi."],
+["Maybe it's true.","That's true to some extent.","It is true in some extents.","It possesses partial veracity.","To some extent là cụm rào đón (hedging) tự nhiên."],
+["I forgot the word.","The word's on the tip of my tongue. It's the thing you use to steam rice.","I have amnesia of this lexical item.","My mind forgets this word already.","Quên từ thì tả bằng công dụng. Giám khảo chấm rất cao kỹ năng này."]],
+fam:[
+["I spoke without any ___ this time.","HESITATE","hesitation"],
+["Could you ___ what you mean by that?","CLEAR","clarify"],
+["It was a slip of the tongue, not a ___ mistake.","DELIBERATELY","deliberate"],
+["I'm not ___ sure about the date.","ENTIRE","entirely"],
+["Her ___ of the problem was really simple.","EXPLAIN","explanation"]],
+q:[
+[1,"Do you like outer space and stars?","thú nhận ít nghĩ tới|một kỷ niệm ngắm sao ở quê|ánh đèn thành phố","That's a tricky one, because I've never really thought about it. I suppose you could say I like the idea of space more than the science. In the city you can hardly see any stars, but at my grandparents' place the sky is incredible. I remember lying on the roof there as a kid, trying to count them."],
+[1,"When was the last time you lost something?","món đồ|tìm ở đâu|cảm giác lúc đó"],
+[1,"Do you collect anything?","có hoặc từng có|lý do bắt đầu|giờ nó ở đâu"],
+[3,"Is it better to make decisions quickly or slowly?","việc nhỏ và việc lớn|hối tiếc|ví dụ chọn ngành học"]]},
+
+{stage:1,title:"Upgrade tired words",vi:"Thay các từ dùng quá nhiều",goal:"Bỏ good, nice, bad, happy, very khỏi phản xạ đầu tiên.",
+items:[
+["rewarding","đáng công, mang lại cảm giác xứng đáng","Teaching is exhausting, but it's incredibly {rewarding}.","Dạy học rất mệt, nhưng vô cùng xứng đáng.","Dùng cho việc bỏ công sức, không dùng cho đồ ăn hay thời tiết."],
+["invigorating","làm sảng khoái, tràn năng lượng","A swim before work is so {invigorating}.","Bơi trước giờ làm thật sảng khoái."],
+["thrilled to bits","sướng rơn","My mum was {thrilled to bits} when I passed.","Mẹ tôi sướng rơn khi tôi thi đậu.","Rất Anh-Anh, thân mật. Một lần trong bài là đủ."],
+["on edge","bồn chồn, căng như dây đàn","I'm always {on edge} the night before a flight.","Tôi luôn bồn chồn vào đêm trước chuyến bay."],
+["down in the dumps","buồn chán, xuống tinh thần","He was a bit {down in the dumps} after the interview.","Anh ấy hơi xuống tinh thần sau buổi phỏng vấn."],
+["full of character","có nét riêng, có hồn","The old quarter is cramped but {full of character}.","Phố cổ chật chội nhưng rất có hồn."],
+["bland","nhạt nhẽo (món ăn, phong cách)","The food looked amazing but tasted pretty {bland}.","Món ăn trông tuyệt vời nhưng vị khá nhạt."],
+["second to none","không đâu bằng","The street food in Saigon is {second to none}.","Đồ ăn đường phố ở Sài Gòn không đâu bằng."],
+["a bit of a letdown","hơi thất vọng","After all that hype, the film was {a bit of a letdown}.","Sau bao lời tung hô, bộ phim hơi gây thất vọng."],
+["worn out","kiệt sức, mệt lử","By Friday evening I'm completely {worn out}.","Đến tối thứ Sáu là tôi mệt lử."],
+["over the moon","vui sướng tột độ","They were {over the moon} about the new baby.","Họ vui sướng tột độ vì em bé mới chào đời."],
+["nothing special","không có gì đặc biệt","My flat is {nothing special}, but it feels like home.","Căn hộ của tôi không có gì đặc biệt, nhưng có cảm giác là nhà."]],
+fix:[
+["The trip was very amazing.","The trip was absolutely amazing.","Amazing đã là tính từ mạnh, đi với absolutely hoặc really, không đi với very."],
+["I'm very exciting about the concert.","I'm very excited about the concert.","-ed cho cảm xúc của người, -ing cho thứ gây ra cảm xúc."],
+["The lesson was so bored.","The lesson was so boring.","Bài học gây chán nên là boring."],
+["It was so nice weather last weekend.","It was such nice weather last weekend.","Such + (adj) + danh từ; so + tính từ."],
+["I felt myself very happy.","I felt really happy.","Feel không cần myself khi nói về cảm xúc."]],
+para:[
+["The food was very good.","The food was absolutely delicious.","The food was very delicious and scrumptiously palatable.","The food was rewarding.","Rewarding là trải nghiệm có công sức, không phải món ăn."],
+["I was very happy.","I was over the moon.","I was euphorically jubilant.","I was over the moons.","Thành ngữ cố định, không đổi số nhiều."],
+["The film was bad.","The film was a bit of a letdown.","The film was a bit of letting down.","The motion picture was egregious.","A letdown là danh từ viết liền."],
+["My town is nice.","My town is small but full of character.","My town is full of characteristics.","My town is aesthetically pleasing in nature.","Full of character là có hồn. Characteristics là đặc điểm."]],
+fam:[
+["The ending was really ___.","DISAPPOINT","disappointing"],
+["I couldn't hide my ___.","EXCITE","excitement"],
+["Working nights is absolutely ___.","EXHAUST","exhausting"],
+["The view was simply ___.","BREATH","breathtaking"],
+["It was one of the most ___ evenings of my life.","MEMORY","memorable"]],
+q:[
+[1,"What was the last film you watched?","kỳ vọng trước đó|một cảnh nhớ nhất|có giới thiệu cho ai không","It was a Vietnamese horror film, actually. Everyone at work had been raving about it, so I went in with really high expectations, and honestly it was a bit of a letdown. The first half was gripping, but the ending felt rushed. The soundtrack was second to none, though."],
+[1,"How do you usually feel at the end of the week?","mức năng lượng|việc đầu tiên làm tối thứ Sáu|so với hồi đi học"],
+[2,"Describe a time you were very happy with something you achieved: what it was; when it happened; how hard it was; and explain why you felt so happy","trước đó khó thế nào|khoảnh khắc biết kết quả|ai ở bên|giờ nghĩ lại"],
+[3,"Do people in your country show their feelings openly?","người già và người trẻ|ở nhà và ở chỗ làm|mạng xã hội"]]},
+
+{stage:1,title:"Power words you can own",vi:"Từ mạnh, dùng đúng 100%",goal:"Dùng được từ sắc thái cao trong câu của chính mình.",
+items:[
+["acclimatize to","thích nghi với (môi trường mới)","It took me a month to {acclimatize to} the cold.","Tôi mất một tháng để thích nghi với cái lạnh.","Tiếng Anh-Mỹ hay nói acclimate."],
+["chaotic","hỗn loạn","Traffic near my office is {chaotic} at six o'clock.","Giao thông gần chỗ tôi làm rất hỗn loạn lúc sáu giờ."],
+["cumbersome","rườm rà, cồng kềnh","The paperwork was so {cumbersome} that I nearly gave up.","Giấy tờ rườm rà đến mức tôi suýt bỏ cuộc."],
+["demotivated","mất động lực","I get {demotivated} when I compare myself to others.","Tôi mất động lực khi so sánh mình với người khác."],
+["ingrained in","ăn sâu vào","Respect for elders is deeply {ingrained in} our culture.","Sự kính trọng người lớn tuổi ăn sâu vào văn hóa của chúng tôi.","Hay đi với deeply."],
+["monotonous","đơn điệu","I quit because the work had become {monotonous}.","Tôi nghỉ vì công việc đã trở nên đơn điệu.","Dùng cho thứ lặp lại, như công việc hoặc giọng nói."],
+["mundane","tẻ nhạt, thường ngày","I listen to podcasts while doing {mundane} chores.","Tôi nghe podcast khi làm những việc nhà tẻ nhạt."],
+["resonate with","chạm tới, tạo đồng cảm","The lyrics really {resonate with} people my age.","Lời bài hát thật sự chạm tới những người ở tuổi tôi.","Chủ ngữ là thứ gây đồng cảm: The song resonates with me."],
+["sentimental","giàu cảm xúc, có giá trị tình cảm","I keep my grandfather's watch for {sentimental} reasons.","Tôi giữ chiếc đồng hồ của ông vì lý do tình cảm.","Sentimental value: giá trị tinh thần."],
+["gravitate towards","tự nhiên bị hút về phía","I tend to {gravitate towards} quiet, thoughtful people.","Tôi thường tự nhiên bị hút về phía những người trầm và sâu sắc."],
+["unflappable","điềm tĩnh, không gì làm nao núng","Our manager is completely {unflappable}, even in a crisis.","Quản lý của chúng tôi cực kỳ điềm tĩnh, kể cả khi khủng hoảng."],
+["drastically","một cách mạnh mẽ, rõ rệt","My sleep has improved {drastically} since I quit coffee.","Giấc ngủ của tôi cải thiện rõ rệt từ khi tôi bỏ cà phê."]],
+fix:[
+["This song resonates me a lot.","This song resonates with me a lot.","Resonate luôn cần with trước người."],
+["I am acclimatized with the noise now.","I am acclimatized to the noise now.","Giới từ là to, giống used to."],
+["The habit is deeply ingrained on people.","The habit is deeply ingrained in people.","Ingrained in."],
+["My work is very monotone.","My work is very monotonous.","Monotone là giọng đều đều. Công việc thì monotonous."],
+["I have a sentimental value with this ring.","This ring has sentimental value for me.","Đồ vật mới có giá trị tình cảm, không phải người."]],
+para:[
+["The process is long and difficult.","The whole process is quite cumbersome.","The process is a cumbersome.","The process is heavily chaotic with length.","Cumbersome là tính từ, không có a khi đứng một mình."],
+["I liked the story because it was like my life.","The story really resonated with me.","I resonated the story deeply.","The story was in resonance to my existence.","Story là chủ ngữ, theo sau là with me."],
+["I got used to the new city.","I gradually acclimatized to the new city.","I was ingrained in the new city.","I climatized the new city.","Ingrained dùng cho thói quen, niềm tin, không dùng cho người đang làm quen."],
+["He is calm under pressure.","He's pretty much unflappable.","He is unflapped.","He exhibits imperturbability.","Unflappable là tính từ khen người giữ bình tĩnh."]],
+fam:[
+["A lack of ___ is my biggest problem.","MOTIVATE","motivation"],
+["The ___ of the job drove me mad.","MONOTONOUS","monotony"],
+["The streets were in complete ___.","CHAOTIC","chaos"],
+["There's been a ___ change in the weather.","DRASTICALLY","drastic"],
+["I tend to get ___ about old photos.","SENTIMENT","sentimental"]],
+q:[
+[1,"Is there any exercise you don't enjoy?","môn cụ thể|vì sao chán|thay bằng môn gì","Running on a treadmill, without a doubt. I find it so monotonous, because you're staring at a wall and counting the minutes. I tend to gravitate towards anything social, like badminton, where you forget you're even exercising."],
+[1,"What part of your day is the most boring?","việc cụ thể|cách làm nó đỡ chán|muốn thay đổi gì"],
+[2,"Describe a time you had to adapt to a new situation: what the situation was; when it happened; what was difficult; and explain how you adapted","ngày đầu tiên|một chi tiết hỗn loạn|bước ngoặt|bài học"],
+[3,"Why do some people adapt to change more easily than others?","tính cách|trải nghiệm từ nhỏ|sự hỗ trợ xung quanh"]]},
+
+{stage:1,title:"Answer, reason, twist",vi:"Kéo dài câu trả lời có mạch",goal:"Mọi câu Part 1 đều có 3 nhịp: trả lời, lý do, góc bất ngờ.",
+items:[
+["the main reason being","mà lý do chính là","I cook at home, {the main reason being} that it's cheaper.","Tôi nấu ăn ở nhà, mà lý do chính là rẻ hơn."],
+["mind you","nhưng mà phải nói thêm là","It's a great city. {Mind you}, it's not cheap.","Đó là thành phố tuyệt vời. Nhưng mà phải nói thêm là không rẻ.","Rất tự nhiên trong tiếng Anh-Anh khi thêm ý ngược lại."],
+["having said that","nói vậy chứ","I love my job. {Having said that}, I could do with a longer holiday.","Tôi yêu công việc của mình. Nói vậy chứ tôi cũng cần kỳ nghỉ dài hơn."],
+["on top of that","thêm vào đó","The rent is high, and {on top of that}, it's miles from my office.","Tiền thuê cao, thêm vào đó lại xa chỗ tôi làm tít tắp."],
+["which means","điều đó nghĩa là","I work from home, {which means} I save two hours a day.","Tôi làm việc ở nhà, nghĩa là tôi tiết kiệm hai tiếng mỗi ngày.","Mệnh đề which nối cả câu: cách kéo dài dễ nhất."],
+["it's not so much ... as","không hẳn là ... mà là","{It's not so much} the price {as} the quality that puts me off.","Không hẳn là giá mà là chất lượng khiến tôi ngại."],
+["when it comes to","khi nói đến","{When it comes to} cooking, I'm hopeless.","Khi nói đến nấu ăn thì tôi vô vọng.","Sau to là danh từ hoặc V-ing."],
+["that's partly why","đó là một phần lý do","I grew up by the sea, and {that's partly why} I can't live without swimming.","Tôi lớn lên cạnh biển, và đó là một phần lý do tôi không sống thiếu bơi lội được."],
+["back when I was","hồi tôi còn","{Back when I was} at school, nobody had a smartphone.","Hồi tôi còn đi học, chẳng ai có điện thoại thông minh."],
+["these days","dạo này, ngày nay","{These days} I hardly ever watch TV.","Dạo này tôi hầu như không xem TV.","Tự nhiên hơn nowadays khi nói về bản thân."],
+["compared to","so với","It's much quieter {compared to} where I used to live.","Yên tĩnh hơn nhiều so với chỗ tôi từng sống."],
+["at the end of the day","suy cho cùng","{At the end of the day}, it's your health that matters.","Suy cho cùng, sức khỏe của bạn mới là điều quan trọng.","Cụm này hay bị lạm dụng: tối đa một lần mỗi bài thi."]],
+fix:[
+["The reason is because I live alone.","The reason is that I live alone.","Reason ... is that. Tránh reason is because."],
+["When it comes to speak English, I get nervous.","When it comes to speaking English, I get nervous.","To ở đây là giới từ nên theo sau là V-ing."],
+["Nowadays, I am living here since 2019.","I have been living here since 2019.","Since + mốc quá khứ đi với hiện tại hoàn thành."],
+["I hardly don't watch TV.","I hardly ever watch TV.","Hardly đã mang nghĩa phủ định."],
+["Comparing with my old flat, this one is huge.","Compared to my old flat, this one is huge.","Compared to/with đứng đầu câu ở dạng phân từ quá khứ."]],
+para:[
+["Also, it is far.","On top of that, it's miles away.","Furthermore, it is situated remotely.","On the top of that, it's far.","Furthermore hợp với Writing. Khi nói dùng on top of that, không có the."],
+["But it is expensive.","Mind you, it's not cheap.","Nevertheless, it is costly in nature.","Mind your, it's expensive.","Not cheap là cách nói giảm rất bản xứ."],
+["I don't care about money. I care about time.","It's not so much the money as the time.","It's not much money but so time.","The pecuniary aspect is subordinate to time.","Cấu trúc not so much A as B."],
+["I live alone so I can do anything.","I live alone, which means I can do whatever I like.","I live alone, that means I can do anything I like it.","I live alone, thereby facilitating liberty.","Which nối cả mệnh đề trước, không dùng that sau dấu phẩy."]],
+fam:[
+["The ___ between the two cities is huge.","DIFFER","difference"],
+["Living alone gives me a lot of ___.","FREE","freedom"],
+["The new office is much more ___.","CONVENIENCE","convenient"],
+["Good ___ matters more than talent.","PREPARE","preparation"],
+["I made a ___ effort to speak more.","CONSCIOUSLY","conscious"]],
+q:[
+[1,"Do you often cook?","tần suất|lý do chính|món tủ và thảm họa bếp núc","These days, yes, almost every evening, the main reason being that eating out in the city has become so expensive. I'm no chef, mind you. I've got about five dishes that I rotate, and my braised pork is probably the only one I'd serve to guests."],
+[1,"Do you prefer working alone or with other people?","loại công việc|ví dụ gần đây|ngoại lệ"],
+[1,"Has your daily routine changed in recent years?","trước đây|bây giờ|điều gì tạo ra thay đổi"],
+[3,"Why do some people find it hard to express themselves clearly?","sợ bị đánh giá|cách dạy ở trường|thiếu luyện tập"]]},
+
+{stage:1,title:"Grammar that earns an 8",vi:"Ngữ pháp linh hoạt khi nói",goal:"Trộn thì và kiểu câu mà không phải nghĩ.",
+items:[
+["I wish I had","giá mà tôi đã","{I wish I had} started learning the piano earlier.","Giá mà tôi đã bắt đầu học piano sớm hơn.","Tiếc về quá khứ: wish + had + V3."],
+["if I hadn't","nếu tôi đã không","{If I hadn't} moved here, I wouldn't have met her.","Nếu tôi đã không chuyển tới đây, tôi đã không gặp cô ấy."],
+["used to","đã từng (giờ không còn)","My street {used to} be surrounded by rice fields.","Phố nhà tôi từng được bao quanh bởi ruộng lúa."],
+["I'm used to","tôi đã quen với","{I'm used to} getting up at five.","Tôi đã quen với việc dậy lúc năm giờ.","Sau to là V-ing. Khác với used to + V."],
+["by the time","đến lúc mà","{By the time} we arrived, the show had already started.","Đến lúc chúng tôi tới nơi thì buổi diễn đã bắt đầu rồi.","Tín hiệu để dùng quá khứ hoàn thành."],
+["not only did","không những đã","{Not only did} he forget my birthday, he also blamed me.","Anh ấy không những quên sinh nhật tôi mà còn đổ lỗi cho tôi.","Đảo ngữ: dùng một lần để nhấn mạnh trong câu chuyện."],
+["the more ... the more","càng ... càng","{The more} I practise, {the more} natural it feels.","Tôi càng luyện thì càng thấy tự nhiên."],
+["what surprised me was","điều làm tôi ngạc nhiên là","{What surprised me was} how friendly everyone was.","Điều làm tôi ngạc nhiên là mọi người thân thiện đến thế."],
+["had it not been for","nếu không nhờ có","{Had it not been for} my teacher, I would have quit.","Nếu không nhờ có cô giáo, tôi đã bỏ cuộc.","Khá trang trọng. Bản đời thường: if it wasn't for."],
+["I've been meaning to","tôi định làm mãi mà chưa làm","{I've been meaning to} call her for weeks.","Tôi định gọi cho cô ấy mấy tuần nay mà chưa gọi."],
+["it's high time","đã đến lúc (đáng ra phải làm rồi)","{It's high time} we took recycling seriously.","Đã đến lúc chúng ta nghiêm túc với việc tái chế.","Sau đó dùng thì quá khứ: we took."],
+["is supposed to","đáng lẽ, được cho là","The course {is supposed to} take three months.","Khóa học đáng lẽ kéo dài ba tháng."]],
+fix:[
+["I'm used to get up early.","I'm used to getting up early.","Be used to + V-ing."],
+["If I would have more time, I would travel.","If I had more time, I would travel.","Mệnh đề if loại 2 dùng quá khứ đơn, không dùng would."],
+["I have visited Hue last year.","I visited Hue last year.","Có mốc thời gian đã xong thì dùng quá khứ đơn."],
+["The more I study, the more I am confident.","The more I study, the more confident I am.","The more + tính từ phải đi liền nhau."],
+["She suggested me to try yoga.","She suggested that I try yoga.","Suggest không đi với O + to V."]],
+para:[
+["I didn't study. I failed.","If I'd studied harder, I would've passed.","If I studied harder, I would have been passed.","Had I engaged in study, success would have ensued.","Điều kiện loại 3 với dạng rút gọn nghe rất tự nhiên."],
+["Before, there was a lake here.","There used to be a lake here.","There was used to be a lake here.","Heretofore a lake existed at this locus.","There used to be: mẫu câu vàng cho chủ đề quê hương."],
+["People were kind. I was surprised.","What surprised me was how kind people were.","What surprised me was how kind were people.","I was surprising by people's kindness.","Sau how + tính từ giữ trật tự chủ ngữ + động từ."],
+["We must fix this problem now.","It's high time we did something about this.","It's high time we do something for this problem already.","It is the zenith of time to act.","It's high time + quá khứ đơn."]],
+fam:[
+["Her English is ___ good for a beginner.","REMARK","remarkably"],
+["I speak more ___ after a coffee.","CONFIDENT","confidently"],
+["Making mistakes is part of the ___ process.","LEARN","learning"],
+["He's a very ___ speaker.","PERSUADE","persuasive"],
+["We need to improve our ___ skills.","COMMUNICATE","communication"]],
+q:[
+[1,"Did you enjoy history when you were at school?","hồi đó|bây giờ|người đã đổi cách nhìn","Not at all, to be honest. It used to be all about memorising dates, so I'd switch off after five minutes. What surprised me was how much I enjoyed it later, once I started visiting places like Hue. If I'd had a teacher who told stories, I probably would've loved it."],
+[2,"Describe something you wish you had learned earlier: what it is; why you didn't learn it; how you feel about it now; and explain why it would have helped you","một kỹ năng thật|tình huống tiếc nhất|kế hoạch bây giờ|so sánh hai phiên bản của bạn"],
+[1,"What would you do if you had more free time?","một việc trì hoãn mãi|với ai|điều gì ngăn bạn"],
+[3,"How has life in your country changed in the last twenty years?","đồ dùng, đi lại|quan hệ hàng xóm|được và mất"]]}
+);
