@@ -11,5 +11,13 @@ window.COACH=[
 ["Từ đúng chủ đề hơn từ to","Một từ đơn giản nhưng chính xác cho chủ đề gây ấn tượng hơn một từ khó đặt sai chỗ.","Speaking Secrets"],
 ["Trượt vài lỗi nhỏ không sao","Mô tả band 9 vẫn cho phép lỗi nhỏ hiếm gặp. Người bản xứ cũng trượt. Sai thì sửa nhanh rồi đi tiếp.","Perfect Pronunciation; Simple Band 9"],
 ["Dùng điểm mạnh của mình","Có người trôi chảy khi nói về cảm xúc, có người khi phân tích. Bí thì lái câu trả lời về phía đó. Nói về cảm xúc của người khác cũng được.","This Student Made Band 9 Look Easy"],
-["Cuối Part 3 đừng buông","Đến lúc này ai cũng mệt và muốn xong. Nếu câu trả lời của bạn đang ngắn dần, hỏi nhanh: người không đồng ý với mình sẽ nói gì?","Simple Band 9"]
+["Cuối Part 3 đừng buông","Đến lúc này ai cũng mệt và muốn xong. Nếu câu trả lời của bạn đang ngắn dần, hỏi nhanh: người không đồng ý với mình sẽ nói gì?","Simple Band 9"],
+["Khoảng 5% từ khó là đủ","Trong câu trả lời band 9, từ mức C1 và C2 chỉ chiếm khoảng 2 đến 5%. Phần còn lại là từ quen dùng thật chuẩn. Câu mẫu ở đây cố ý dày hơn để bạn học; khi thi, một hai cụm mỗi câu trả lời là đẹp.","Speaking Tips"],
+["Lúc tập thì liều, lúc thi thì chắc","Khi luyện, cứ thử cụm mới và chấp nhận sai. Ngày thi chỉ dùng cụm bạn đã nói trơn, vì một từ chưa chắc có thể kéo điểm từ vựng, phát âm và trôi chảy cùng lúc.","Speaking Tips"],
+["Quên từ thì nói vòng, đừng dừng","Không nhớ ra hindered thì nói stopped them from doing well. Kém chính xác một chút nhưng trôi chảy vẫn lợi hơn đứng tìm từ hoàn hảo.","Why Perfect English Hurts Your Score"],
+["Đi sâu một ý, đừng kể ba ý","Liệt kê nhiều ý khiến câu nào cũng nông. Chọn một ý, giải thích, đưa một ví dụ cụ thể, rồi mới lật sang mặt kia.","Band 9 Is Simpler Than You Think"],
+["Người hướng nội: đóng vai 15 phút","Hãy tưởng tượng người chấm là bạn thân và diễn một phiên bản thư thái của mình. Một thí sinh kín tiếng thi lại theo cách này và nói trôi hơn hẳn.","Why Perfect English Hurts Your Score"],
+["Thành ngữ: ít thôi","Hai người bản xứ nói chuyện cả tiếng rưỡi có khi chỉ dùng chừng mười thành ngữ. Cụm động từ và cách nói đời thường mới là thứ dùng liên tục.","Speaking Tips"],
+["Kiểm tra: mình có đang trả lời đúng đề?","Lái về chuyện mình rành là tốt, miễn vẫn đúng câu hỏi. Lạc đề nhiều lần sẽ mất điểm trôi chảy và mạch lạc dù tiếng Anh rất hay.","Band 9 Is Simpler Than You Think"],
+["Cười và giao tiếp mắt không tính điểm","IDP và Hội đồng Anh đều nói vậy. Cứ lịch sự, còn sức thì dồn vào câu trả lời.","Speaking Tips"]
 ];
