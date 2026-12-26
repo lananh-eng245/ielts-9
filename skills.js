@@ -1,0 +1,18 @@
+/* ---------- bài kỹ năng của từng giai đoạn, kho đề Part 1 và Part 2 ---------- */
+const isVi=t=>/[^\x00-\x7F‘’“”]/.test(t.replace(/[‘’“”]/g,''));
+const skDone=i=>S.done['k'+i]||0;
+const skillList=n=>`<h3 style="margin:20px 0 8px">Kỹ năng của giai đoạn này</h3><div class="sks">${SKILLS.map((k,i)=>k.m===n?`<button class="todo ${skDone(i)?'done':''}" data-skill="${i}"><span class="dot">${ic(skDone(i)?'ok':'bulb')}</span><span><b>${esc(k.t)}</b><span class="soft sm">${esc(k.g)}</span></span><span class="go">${ic('go')}</span></button>`:'').join('')}</div>`;
+const skillToday=(n,td)=>{const i=SKILLS.findIndex((k,x)=>k.m===n&&!skDone(x));return i<0?'':td(`data-skill="${i}"`,'bulb','Kỹ năng: '+esc(SKILLS[i].t),esc(SKILLS[i].g))};
+/* mẹo mở dần từng cái, đọc theo, chọn, nói từ tiếng Việt, rồi tự trả lời */
+function openSkill(i){const k=SKILLS[i],p=/^Describe/.test(k.q)?2:k.m>6?3:1,all=[...k.tip.map(x=>[x[2],x[1]]),...k.say],r=skDone(i);
+ const tips={t:'custom',go:next=>{let n=1;const f=()=>{frame(pct(),`<p class="task">${esc(k.t)}</p><div class="steps">${k.tip.slice(0,n).map(x=>`<div class="st"><p><b>${esc(x[0])}</b></p><div style="display:flex;margin-top:4px"><p class="en ph" style="flex:1;font-size:18.5px">${esc(x[1])}</p>${spk(x[1],'s')}</div><p class="soft sm">${esc(x[2])}</p></div>`).join('')}</div><p class="soft" style="margin-top:14px">Đọc to câu mẫu rồi mở mẹo tiếp theo.</p>`,`<button class="btn full" id="nx">${n<k.tip.length?'Mẹo tiếp theo':'Tiếp'}</button>`);const a=document.querySelectorAll('.st');n>1&&a[a.length-1].scrollIntoView({block:'center'});say(k.tip[n-1][1]);$('nx').onclick=()=>{if(n<k.tip.length){n++;f()}else next()}};f()}};
+ run([{t:'info',html:`<p><span class="tag">Giai đoạn ${k.m}</span></p><h1 style="margin:8px 0">${esc(k.t)}</h1><p style="font-size:18px">${esc(k.why)}</p>`},tips,
+  ...shuf(k.pick).map(x=>{const vi=isVi(x[1]),o=opt(isVi(x[0])?'Chọn đáp án hợp nhất':'Chọn câu nối hoặc câu trả lời hay nhất',`<p class="${isVi(x[0])?'':'en '}say">${esc(x[0])}</p>`,x[1],[x[2],x[3]],null,x[1],!vi);o.why=x[4];return o}),
+  ...(r?shuf(all).slice(0,5):k.say).map(x=>Q.flash(x[0],x[1])),
+  {t:'custom',go:next=>{const x=k.tip[r%k.tip.length];speakCard({ex:x[1],xv:x[2],nt:x[0],end:'Tiếp'},next)}},
+  builderQ({p,q:k.q,ask:k.q.split(':')[0]})],k.t,finish('k'+i,'bài kỹ năng','Hôm nay thử dùng một mẹo này khi nói chuyện hoặc khi đọc script.'))}
+function bankList(){const f=x=>x.f?' <span class="tag">hay gặp</span>':'';
+ return `<h2 style="margin:28px 0 4px">Kho đề</h2><p class="soft" style="margin-bottom:12px">${BANK.p1.length} chủ đề Part 1 và ${BANK.p2.length} thẻ Part 2 kèm câu Part 3. Bấm vào đề để tự trả lời từng tầng. Nhãn hay gặp là đề có trong bản dự đoán Quý 1/2027 của trung tâm luyện thi, không phải đề chính thức.</p><details class="pr"><summary><b>Part 1: ${BANK.p1.length} chủ đề</b></summary><div class="in">${BANK.p1.map((x,i)=>`<button class="bk en" data-b1="${i}">${esc(x.t)}${f(x)}</button>`).join('')}</div></details><details class="pr"><summary><b>Part 2 và 3: ${BANK.p2.length} thẻ</b></summary><div class="in">${BANK.p2.map((x,i)=>`<button class="bk en" data-b2="${i}">${esc(x.c)}${f(x)}</button>`).join('')}</div></details>`}
+const askP1=x=>run(x.q.map(q=>builderQ({p:1,q})),x.t,gymEnd);
+const askP2=c=>run([builderQ({p:2,q:c.c+': '+c.b.concat(c.e).join('; '),ask:c.c}),...c.t.map(q=>builderQ({p:3,q}))],c.c,gymEnd);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.skill)return openSkill(+d.skill);if(d.b1)return askP1(BANK.p1[+d.b1]);if(d.b2)return askP2(BANK.p2[+d.b2])});

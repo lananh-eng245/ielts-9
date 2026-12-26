@@ -1,31 +1,22 @@
-/* Lộ trình cá nhân 18 tháng. u: unit, i: bài phát triển ý, l: mức script, b: đọc thêm trong sách của Ni */
+/* Lộ trình cá nhân 18 tháng. u: unit, i: bài phát triển ý, l: mức script */
 window.PROGRAM=[
 {t:"Mở miệng mỗi ngày",m:"Tháng 1 đến 2",f:"Không bao giờ im lặng. Câu nào cũng có đủ bốn nhịp.",u:[1,2,5],i:[0,4,11],l:1,
- b:[["Lessons for IELTS Advanced Speaking","Unit 1, trang 6 đến 15: nối ý và so sánh"],["Vocabulary and Phrases List (IELTS Advantage)","Phần 1: cụm mở ý kiến, nêu ví dụ"],["Speaking Preparation Full Course","Làm bài pre-test, giữ lại bản ghi âm để so sánh sau này"]],
  c:"Bốc 10 câu Part 1, ít nhất 8 câu nói được từ ba câu trở lên mà không nhìn script."},
 {t:"Từ có sắc thái, câu linh hoạt",m:"Tháng 3 đến 4",f:"Bỏ good, nice, very. Trộn thì tự nhiên.",u:[3,4,6],i:[1,2],l:1,
- b:[["Vocabulary and Phrases List (IELTS Advantage)","Phần 2: 20 từ mạnh, đọc câu gốc của thí sinh"],["Lessons for IELTS Advanced Speaking","Unit 2, trang 16 đến 29: mở rộng bằng câu hỏi What, Why, How. Unit 4, trang 42 đến 53: chọn đúng thì"]],
  c:"Kể lại ngày hôm qua trong khoảng 1 phút, dùng ít nhất 5 cụm đã học và không lặp very."},
 {t:"Part 1: con người và nhà cửa",m:"Tháng 5 đến 6",f:"Nói chuyện đời thường có chi tiết riêng.",u:[7,8,9,10],i:[3,5],l:2,
- b:[["IELTS Advanced Speaking Part 1","Chủ đề 1, 8, 16, 17: công việc, đồ ăn, thói quen, thức khuya"],["IELTS Speaking Vocabulary","Phần Food and Nutrition, Accommodation"],["Speaking Actual Tests 2021","Part 1: Hometown, The area you live in, Sleep"]],
  c:"Trả lời 12 câu liên tiếp về công việc, nhà, thói quen, đồ ăn mà câu nào cũng có một chi tiết thật."},
 {t:"Part 1: quan hệ và sở thích",m:"Tháng 7 đến 8",f:"Không thích vẫn nói được dài.",u:[11,12,13,14,34],i:[6],l:2,
- b:[["IELTS Advanced Speaking Part 1","Chủ đề 3, 4, 6, 7, 18: giày, công nghệ, ảnh, gặp người mới, đọc sách"],["Lessons for IELTS Advanced Speaking","Unit 5, trang 54 đến 63: nói về tương lai, quà tặng, và cách bám vào điều mình biết"],["IELTS Speaking Vocabulary","Phần Friends and Family, Modern Technology, Fashion and Shopping"]],
  c:"Bốc 3 chủ đề lạ, nói trọn mỗi chủ đề 4 câu hỏi mà không cần mở khung gợi ý."},
 {t:"Part 2: dựng câu chuyện",m:"Tháng 9 đến 10",f:"Bốn khung hình, có cao trào, có nhìn lại.",u:[15,16,17],i:[7,8],l:3,
- b:[["Lessons for IELTS Advanced Speaking","Unit 7, trang 78 đến 89: kể theo trình tự thời gian. Unit 3, trang 30 đến 41: hình dung rồi tả một tòa nhà"],["Complete Cue Cards 2023 đến 2025","Nhóm Places, People: mỗi tuần 2 thẻ"],["Get IELTS Band 9 Speaking","Phần II: đọc 1 bài, gạch chân bốn khung hình, không học thuộc"]],
  c:"Nói liền khoảng 2 phút với 3 cue card bất kỳ, chỉ nhìn 4 từ khóa của mình."},
 {t:"Part 2: đồ vật, sự kiện, quyết định",m:"Tháng 11 đến 12",f:"Biến chuyện nhỏ thành 2 phút có hồn.",u:[18,19,20,35],i:[],l:3,
- b:[["Lessons for IELTS Advanced Speaking","Unit 9, trang 100 đến 111: tả quy trình, đồ thủ công"],["Complete Cue Cards 2023 đến 2025","Nhóm Achievements, Items, Media: mỗi tuần 2 thẻ"],["Speaking Actual Tests 2021","Part 2: chọn 10 đề, tự nói trước rồi mới đọc bài mẫu"]],
  c:"Dùng một câu chuyện thật cho 3 cue card khác nhau mà nghe vẫn hợp đề."},
 {t:"Part 3: học cách lập luận",m:"Tháng 13 đến 14",f:"Ý kiến, gốc rễ, ví dụ Việt Nam, mặt kia, chốt.",u:[21,22,23,24,25],i:[9,10],l:4,
- b:[["Lessons for IELTS Advanced Speaking","Unit 8, trang 90 đến 99 và Unit 10, trang 112 đến 125: môi trường, sức khỏe, trạng từ mức độ, câu phức"],["Build Your Success (Phu Nguyen)","Phần The environment and pollution"],["IELTS Speaking Vocabulary","Phần Pollution, Climate Change, Fitness and Health, School and Education"]],
  c:"Với một câu Part 3 lạ, nói đủ năm tầng ý, có ít nhất một ví dụ Việt Nam cụ thể."},
 {t:"Part 3: xã hội Việt Nam và thế giới",m:"Tháng 15 đến 16",f:"Linh hoạt, có sắc thái, không lặp từ.",u:[26,27,28,29,30,31,36],i:[],l:4,
- b:[["Lessons for IELTS Advanced Speaking","Unit 6, trang 64 đến 77: từ đồng nghĩa, cách bảo vệ ý kiến, cách kết"],["Build Your Success (Phu Nguyen)","Phần Working from home, Advertising, Technology"],["Ultimate Vocabulary Guide for IELTS","Phần từ vựng theo chủ đề ở cuối sách"]],
  c:"Tranh luận cả hai phía của một vấn đề xã hội Việt Nam, mỗi phía khoảng 1 phút."},
 {t:"Về đích",m:"Tháng 17 đến 18",f:"Thi thử đều, chỉ mài thứ còn vấp.",u:[32,33],i:[],l:4,
- b:[["Speaking Actual Tests 2021","Mỗi tuần 1 bộ đủ ba phần, nói trước, đọc mẫu sau"],["Speaking Preparation Full Course","Làm post-test ở trang 68 và so với bản ghi âm tháng đầu"],["Dự đoán đề của quý đang thi","Cập nhật lại lúc đó, vì chủ đề thay đổi theo quý"]],
  c:"Ba bài thi thử liên tiếp đều trôi chảy cả ba phần, theo tự đánh giá và nhận xét của một người chấm có kinh nghiệm."}
 ];
 window.RHYTHM=[["Thứ Hai","Cụm mới"],["Thứ Ba","Phát triển ý"],["Thứ Tư","Dùng đúng, ghép câu"],["Thứ Năm","Đọc script"],["Thứ Sáu","Phản xạ"],["Thứ Bảy","Nói thật"],["Chủ nhật","Ôn nhẹ hoặc nghỉ"]];
