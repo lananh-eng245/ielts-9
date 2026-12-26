@@ -61,6 +61,8 @@ function pickVoice(){const v=enVoices(),nice=/Natural|Enhanced|Premium|Google UK
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
 let UTT=null;
 function say(t,after,rate){stopSay();const hs=S.voice?null:vParts(t);if(hs)vPlay(hs,(rate||S.rate)/.92,after,()=>sayDevice(t,after,rate));else sayDevice(t,after,rate)}
+/* đọc đáp án vừa bấm; dấu ba chấm chỉ là chỗ trống */
+const sayOpt=t=>say(t.replace(/\s*\.\.\.\s*/g,' ').trim());
 function sayDevice(t,after,rate){try{const u=new SpeechSynthesisUtterance(t);UTT=u;if(VO)u.voice=VO;u.lang=VO?VO.lang:'en-GB';u.rate=rate||S.rate;let f=0;const end=()=>{if(!f){f=1;after&&after()}};u.onend=end;u.onerror=end;speechSynthesis.speak(u)}catch(e){after&&after()}}
 function stopSay(){vStop();if(UTT){UTT.onend=UTT.onerror=null;UTT=null}try{speechSynthesis.cancel()}catch(e){}}
 let unlocked=false;addEventListener('touchend',()=>{if(unlocked)return;unlocked=true;try{speechSynthesis.speak(new SpeechSynthesisUtterance(''))}catch(e){}},{passive:true});
@@ -149,11 +151,11 @@ function show(){const q=L.q[L.i];stopSay();L.sel=null;L.lock=false;
  frame(pct(),b,f);bind(q);if(q.auto)setTimeout(()=>L&&L.q[L.i]===q&&!L.lock&&say(q.auto),250)}
 function bind(q){const pl=$('play'),ck=$('ck'),go=()=>{L.i++;show()};
  if($('nx')){$('nx').onclick=()=>{if(q.p)srsAdd(q.p.id);go()}}
- if(q.t==='opt')pl.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(L.lock)return;pl.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===o));L.sel=o.dataset.v;ck.disabled=false});
+ if(q.t==='opt')pl.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(L.lock)return;pl.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===o));L.sel=o.dataset.v;ck.disabled=false;if(q.isEn)sayOpt(o.dataset.v)});
  if(q.t==='type'){const ins=[...pl.querySelectorAll('.pi input')];ins.forEach((i,k)=>{i.oninput=()=>ck.disabled=ins.some(x=>!x.value.trim());i.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();if(ins[k+1])ins[k+1].focus();else if(!ck.disabled)$('ck')?$('ck').click():0}}});if(ins[0].value)ck.disabled=false;if(!iOS)ins[0].focus()}
  if(q.t==='build'){L.pk=[];const paint=()=>{$('dr').innerHTML=L.pk.map((t,i)=>`<button class="tile en" data-d="${i}">${esc(q.tiles[t])}</button>`).join('');pl.querySelectorAll('[data-t]').forEach(x=>x.classList.toggle('used',L.pk.includes(+x.dataset.t)));ck.disabled=!L.pk.length;$('dr').querySelectorAll('[data-d]').forEach(x=>x.onclick=()=>{if(!L.lock){L.pk.splice(+x.dataset.d,1);paint()}})};pl.querySelectorAll('[data-t]').forEach(x=>x.onclick=()=>{if(!L.lock){L.pk.push(+x.dataset.t);paint()}})}
  if(q.t==='tap')pl.querySelectorAll('[data-w]').forEach(x=>x.onclick=()=>{if(L.lock)return;pl.querySelectorAll('[data-w]').forEach(y=>y.classList.toggle('sel',y===x));L.sel=+x.dataset.w;ck.disabled=false});
- if(q.t==='match'){let a=null,left=q.ps.length;pl.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(!a||a.dataset.m===o.dataset.m){a&&a.classList.remove('sel');a=o;o.classList.add('sel');return}
+ if(q.t==='match'){let a=null,left=q.ps.length;pl.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(o.dataset.m==='e')sayOpt(o.textContent);if(!a||a.dataset.m===o.dataset.m){a&&a.classList.remove('sel');a=o;o.classList.add('sel');return}
    if(a.dataset.id===o.dataset.id){[a,o].forEach(x=>{x.classList.remove('sel');x.classList.add('gone')});tone([660]);a=null;if(!--left)setTimeout(go,350)}else{const b=a;a=null;[b,o].forEach(x=>{x.classList.remove('sel');x.classList.add('wrong')});tone([220]);srsMark(o.dataset.id,false);setTimeout(()=>[b,o].forEach(x=>x.classList.remove('wrong')),600)}})}
  if(q.t==='flash'){$('rv').onclick=()=>{L.lock=true;$('fa').innerHTML=`<div class="intro" style="margin-top:18px"><div style="display:flex;align-items:flex-start"><p class="en say" style="flex:1">${q.p?hi(q.p):esc(q.en)}</p>${spk(q.en)}</div></div>`;say(q.en);$('pf').firstChild.innerHTML=`<div class="row"><button class="btn ghost" id="f0">Chưa bật ra</button><button class="btn good" id="f1">Nói được rồi</button></div>`;
    const d=ok=>{L.tot++;if(ok)L.right++;else if(!q.again)L.q.push(Object.assign({},q,{again:1}));if(q.p&&!q.again)srsMark(q.p.id,ok);save();go()};$('f0').onclick=()=>d(false);$('f1').onclick=()=>d(true)};
@@ -215,7 +217,7 @@ function openIdea(i){const d=IDEAS[i],r=S.done['i'+i]||0;const q=[
  builderQ({p:0,q:d.q[r%d.q.length],steps:d.steps})];
  run(q,d.t,finish('i'+i,'bài phát triển ý','Khung này dùng lại được cho mọi chủ đề.'))}
 function orderQ(d,next){const it=shuf(d.demo.map((x,i)=>i));let k=0;frame(pct(),`<p class="task">Bấm các câu theo đúng mạch ý</p><p class="en say">${esc(d.demoQ)}</p><div class="opts">${it.map(i=>`<button class="opt en" data-o="${i}">${esc(d.demo[i][1])}</button>`).join('')}</div>`,`<p class="soft" id="om">Câu đầu tiên là <b>${esc(d.demo[0][0])}</b>.</p>`);
- document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(b.classList.contains('right'))return;if(+b.dataset.o===k){b.classList.add('right');tone([660]);k++;if(k<d.demo.length)$('om').innerHTML=`Tiếp theo là <b>${esc(d.demo[k][0])}</b>.`;else{$('om').parentElement.innerHTML='<button class="btn full good" id="nx">Tiếp</button>';$('nx').onclick=next}}else{b.classList.add('wrong');tone([220]);setTimeout(()=>b.classList.remove('wrong'),500)}})}
+ document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{sayOpt(b.textContent);if(b.classList.contains('right'))return;if(+b.dataset.o===k){b.classList.add('right');tone([660]);k++;if(k<d.demo.length)$('om').innerHTML=`Tiếp theo là <b>${esc(d.demo[k][0])}</b>.`;else{$('om').parentElement.innerHTML='<button class="btn full good" id="nx">Tiếp</button>';$('nx').onclick=next}}else{b.classList.add('wrong');tone([220]);setTimeout(()=>b.classList.remove('wrong'),500)}})}
 
 /* ---------- script chạy màn hình ---------- */
 const MODE=[['Đọc theo','Nghe từng câu rồi đọc to.'],['Mờ dần','Một phần từ bị ẩn. Bấm vào dòng để xem lại.'],['Ba từ đầu','Chỉ còn ba từ mở đầu mỗi câu.'],['Chỉ còn ý','Chỉ thấy nghĩa hoặc tầng ý, tự nói tiếng Anh.'],['Của bạn','Giữ khung, thay bằng chuyện thật của bạn.']];
