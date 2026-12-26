@@ -17,7 +17,7 @@ svg.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;str
 .top{display:flex;align-items:center;margin-bottom:18px}.brand{display:flex;align-items:center;margin-right:auto;font-weight:900;font-size:19px;line-height:1.1}.brand svg{width:46px;height:38px;margin-right:9px}.brand small{display:block;font-size:12.5px;color:var(--soft);font-weight:700}
 .stat{display:flex;align-items:center;font-weight:900;margin-left:14px}.stat svg{width:20px;height:20px;margin-right:4px;color:var(--sund)}
 .icb{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin-left:6px}
-nav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
 nav button{display:flex;flex-direction:column;align-items:center;font-size:12px;font-weight:800;color:var(--soft);padding:6px 2px;border-radius:12px;line-height:1.2}nav button svg{margin-bottom:3px}nav button[aria-current=page]{color:var(--pri);background:var(--prib)}
 @media(min-width:900px){#app{padding-left:230px;padding-bottom:40px;max-width:1240px;padding-right:28px}nav{right:auto;top:0;width:200px;border-top:0;border-right:1px solid var(--line);grid-template-columns:1fr;align-content:start;padding:26px 12px;gap:4px}nav button{flex-direction:row;font-size:15px;padding:12px 14px}nav button svg{margin:0 11px 0 0}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
@@ -79,3 +79,6 @@ mark,.ph{color:var(--ox)}mark{background:none;font-weight:700;box-shadow:inset 0
 .mine{width:100%;height:44px;margin-top:14px}
 .tag.b6{background:var(--badb);color:var(--warn)}.tag.b9{background:var(--okb);color:var(--ok)}
 .coach{margin-bottom:14px}.coach summary{cursor:pointer;list-style:none}.coach summary::-webkit-details-marker{display:none}.ci{border-top:1px solid var(--line);padding:12px 0 0;margin-top:12px}
+
+.tpc{text-align:left}.tpc .bar{margin:12px 0 7px}.th{margin:26px 0 10px}.tact{margin:4px 0}.pr .in.pt1{padding-top:14px}.pat{font-size:20px;font-weight:700}@media(max-width:480px){nav{padding-left:2px;padding-right:2px}nav button{font-size:10.5px;letter-spacing:-.1px;white-space:nowrap;padding:6px 0}.tact .btn{padding-left:8px;padding-right:8px}.tact{flex-wrap:wrap}.tact .btn{flex:1 1 45%}}
+.inst{margin:10px 0 14px;padding-left:22px}.inst li{margin:8px 0}

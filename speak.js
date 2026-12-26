@@ -12,19 +12,20 @@ async function voiceLoad(){if(VC.ok)return;if(VC.wait)return VC.wait;
   const m=new Map();f.dict.split('\n').forEach(l=>{const i=l.indexOf(' ');if(i>0)m.set(l.slice(0,i),l.slice(i+1))});const X=window.EXTRA_PH||{};Object.keys(X).forEach(k=>m.set(k,X[k]));VC.dict=m;
   await SkyEngine.load(ort,f);VC.ok=true})().catch(e=>{VC.wait=null;throw e});return VC.wait}
 /* từ điển: tra thẳng, rồi thử đuôi s, ed, ing, 's */
-function phones(w){const D=VC.dict;w=w.toLowerCase();if(D.has(w))return D.get(w).split(' ');
+const fold=t=>(t.normalize?t.normalize('NFD').replace(/[\u0300-\u036f]/g,''):t).replace(/đ/g,'d').replace(/Đ/g,'D');
+function phones(w){const D=VC.dict;w=fold(w).toLowerCase();if(D.has(w))return D.get(w).split(' ');
  const add=(b,x)=>D.has(b)?D.get(b).split(' ').concat(x):null,z=b=>{const p=D.has(b)?D.get(b).split(' ').pop():'';return/^(S|Z|SH|CH|JH|ZH)$/.test(p)?['IH0','Z']:/^(P|T|K|F|TH)$/.test(p)?['S']:['Z']},d=b=>{const p=D.has(b)?D.get(b).split(' ').pop():'';return/^[TD]$/.test(p)?['IH0','D']:/^(P|K|F|S|SH|CH|TH)$/.test(p)?['T']:['D']};
  for(const [re,fn] of [[/'s$/,b=>add(b,z(b))],[/s$/,b=>add(b,z(b))],[/es$/,b=>add(b,z(b))],[/ed$/,b=>add(b,d(b))||add(b+'e',d(b+'e'))||add(b.slice(0,-1),d(b.slice(0,-1)))],[/ing$/,b=>add(b,['IH0','NG'])||add(b+'e',['IH0','NG'])||add(b.slice(0,-1),['IH0','NG'])],[/ly$/,b=>add(b,['L','IY0'])]])if(re.test(w)){const r=fn(w.replace(re,''));if(r)return r}
  return null}
 /* câu → từng từ hiện trên màn hình, mỗi từ gồm một hay nhiều từ tra được */
-function tokens(t){const o=[];t.replace(/\.\.\./g,' ').split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).forEach(raw=>{const parts=raw.replace(/[‘’]/g,"'").split(/[-–/]/).map(x=>x.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g,'')).filter(Boolean);o.push({raw,parts:parts.map(w=>({w,ph:phones(w)}))})});return o}
+function tokens(t){const o=[];t.replace(/\.\.\./g,' ').split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).forEach(raw=>{const parts=fold(raw).replace(/[‘’]/g,"'").split(/[-–/]/).map(x=>x.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g,'')).filter(Boolean);o.push({raw,parts:parts.map(w=>({w,ph:phones(w)}))})});return o}
 function resample(x,sr){if(sr===16000)return x;const R=sr/16000,n=Math.floor(x.length/R),y=new Float32Array(n),hw=16,c=Math.min(1,1/R)*.95;
  const H=Math.ceil(hw/c);for(let i=0;i<n;i++){const p=i*R,k0=Math.ceil(p-H),k1=Math.floor(p+H);let s=0,z=0;for(let k=Math.max(0,k0);k<=Math.min(x.length-1,k1);k++){const d=(k-p)*c,a=Math.PI*d,w=(Math.abs(d)<1e-6?1:Math.sin(a)/a)*(.5+.5*Math.cos(Math.PI*(k-p)/H));s+=x[k]*w;z+=w}y[i]=z?s/z:0}return y}
 async function toPcm(blob){AC=AC||new (window.AudioContext||window.webkitAudioContext)();const b=await blob.arrayBuffer(),a=await new Promise((ok,no)=>{const r=AC.decodeAudioData(b,ok,no);if(r&&r.catch)r.catch(no)});
  const x=new Float32Array(a.length);for(let c=0;c<a.numberOfChannels;c++){const d=a.getChannelData(c);for(let i=0;i<d.length;i++)x[i]+=d[i]/a.numberOfChannels}
  let y=resample(x,a.sampleRate),m=0;for(let i=0;i<y.length;i++)m=Math.max(m,Math.abs(y[i]));if(m<.004)return null;const g=Math.min(20,.6/m);for(let i=0;i<y.length;i++)y[i]*=g;return y}
 async function judge(pcm,text){const tk=tokens(text),fl=[];tk.forEach((t,i)=>t.parts.forEach(p=>{if(p.ph)fl.push({w:p.w,ph:p.ph,i})}));if(!fl.length)return{none:true};
- const r=await SkyEngine.score(pcm,fl);if(r.short)return r;tk.forEach((t,i)=>{const l=r.words.filter((_,j)=>fl[j].i===i);t.s=l.length?Math.round(l.reduce((a,x)=>a+x.s,0)/l.length):null;t.ph=[].concat(...l.map(x=>x.ph));t.w=t.raw.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g,'')});
+ const r=await SkyEngine.score(pcm,fl);if(r.short)return r;tk.forEach((t,i)=>{const l=r.words.filter((_,j)=>fl[j].i===i);t.s=l.length?Math.round(l.reduce((a,x)=>a+x.s,0)/l.length):null;t.ph=[].concat(...l.map(x=>x.ph));t.w=t.raw.replace(/^[^A-Za-zÀ-ỹ]+|[^A-Za-zÀ-ỹ]+$/g,'')});
  /* chỗ ngắt dài giữa hai từ, bỏ qua chỗ có dấu câu */
  const gaps=[];for(let i=1;i<tk.length;i++){const a=tk[i-1].ph,b=tk[i].ph;if(a.length&&b.length&&(b[0].t-a[a.length-1].t)*.04>.75&&!/[,.;:!?]["']?$/.test(tk[i-1].raw))gaps.push(tk[i].w)}
  return{s:r.s,tk,gaps}}
