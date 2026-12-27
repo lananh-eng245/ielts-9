@@ -1,6 +1,6 @@
-# Sky Nine · IELTS Speaking
+# Sky Nine · IELTS Speaking và Writing
 
-Web luyện IELTS cho người Việt, mục tiêu 8.0 đến 9.0. Phần Speaking làm trước; Listening, Reading, Writing sẽ thêm sau.
+Web luyện IELTS cho người Việt, mục tiêu 8.0 đến 9.0. Đã có Speaking và Writing; Listening, Reading sẽ thêm sau.
 
 Trang web: https://lananh-eng245.github.io/ielts-9/
 
@@ -15,6 +15,10 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/scripts.js`: script chạy màn hình, 4 mức
 - `data/bank.js`: ngân hàng câu hỏi Part 1, 2, 3
 - `data/program.js`: lộ trình 18 tháng
+- `data/writing-1.js`: lộ trình Writing 8 giai đoạn, 32 bài kỹ năng
+- `data/writing-2.js`: 112 cụm học thuật, 20 cặp câu band 6 và band 8
+- `data/writing-3.js`: 12 bài mẫu, 36 đề Task 2, 6 đề Task 1 (số liệu minh họa)
+- `writing.js`: các trang Writing, biểu đồ, phòng viết và bộ soát lỗi chạy trên máy người học
 - `app.js`, `app.css`: giao diện, không cần build
 
 Bài học được viết mới. Tiến độ học lưu trong trình duyệt của từng máy.
