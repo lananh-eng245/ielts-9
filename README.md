@@ -17,8 +17,9 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/program.js`: lộ trình 18 tháng
 - `data/writing-1.js`: lộ trình Writing (khởi động và 8 giai đoạn), 47 bài kỹ năng
 - `data/writing-2.js`: 160 cụm học thuật, 20 cặp câu band 6 và band 8, 12 ví dụ có thật kèm nguồn
-- `data/writing-3.js`: 13 bài mẫu, 36 đề Task 2, 7 đề Task 1 (số liệu minh họa)
+- `data/writing-3.js`: 13 bài mẫu, 50 đề Task 2, 10 đề Task 1 (số liệu minh họa)
 - `data/writing-4.js`: khung bài từng câu cho 13 dạng đề
+- `data/writing-5.js`: đề và cơ sở chọn đáp án cho từng mẹo, từng câu hỏi (cùng thứ tự với `WLESSON`)
 - `writing.js`: các trang Writing, biểu đồ, phòng viết và bộ soát lỗi chạy trên máy người học
 - `app.js`, `app.css`: giao diện, không cần build
 
