@@ -9,7 +9,7 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/upgrade.js`: 40 cặp câu band 6 và band 9
 - `data/coach.js`: lời khuyên của người chấm, tóm từ video
 - `speak.js`, `speech/`: đọc to và chấm từng âm, chạy ngay trên máy người học
-- `data/topics.js`, `topics.js`: 23 chủ đề, 230 cụm, mẫu câu và script theo chủ đề
+- `data/topics.js`, `topics.js`: 23 chủ đề, 386 cụm, mẫu câu và script theo chủ đề
 - `voice.js`, `audio/`: giọng đọc nữ tạo sẵn
 - `data/ideas.js`: 12 bài phát triển ý
 - `data/scripts.js`: script chạy màn hình, 4 mức
