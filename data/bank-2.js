@@ -1,4 +1,4 @@
-/* Chủ đề Part 1 và thẻ Part 2 thêm vào kho đề. Dạng đề lấy từ sách của Ni, câu hỏi viết lại. */
+/* Chủ đề Part 1 và thẻ Part 2 thêm vào kho đề. */
 BANK.p1.push(
 {"t":"Plants","q":["Do you keep any plants at home?","Is there a plant that is special in your culture?","Would you rather receive a plant or a bunch of flowers?","Why do some people talk to their plants?"]},
 {"t":"The countryside","q":["Have you ever lived in the countryside?","What would you miss most if you moved there?","What did you do on your last trip out of the city?","Is the countryside changing in Vietnam?"]},

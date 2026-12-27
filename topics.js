@@ -8,15 +8,14 @@ const tScr=i=>SC.filter(s=>s.tp===i);
 const tSaid=i=>TOPICS[i].w.filter((_,j)=>S.srs['t'+i+'.'+j]).length;
 let openT=null;
 function topicsPage(){if(openT!==null)return topicPage(openT);
- return `<div class="head"><h1>Topics</h1><p>${TOPICS.length} chủ đề hay gặp, gom từ các sách của bạn. Mỗi chủ đề có cụm từ, mẫu câu và script cho Part 1, 2, 3. Câu ví dụ và script được soạn mới ở mức band 8 đến 9.</p></div><div class="grid">${TOPICS.map((t,i)=>{const n=tSaid(i),k=tScr(i).filter(s=>S.done[s.id]).length;return `<button class="card tpc" data-topic="${i}"><h2>${esc(t.vi)}</h2><p class="en soft">${esc(t.t)}</p><div class="bar"><i style="width:${(n+k)/(t.w.length+4)*100}%"></i></div><p class="soft sm">${n}/${t.w.length} cụm, ${k}/4 script</p></button>`}).join('')}</div>`}
+ return `<div class="head"><h1>Topics</h1><p>${TOPICS.length} chủ đề hay gặp. Mỗi chủ đề có cụm từ, mẫu câu và script cho Part 1, 2, 3. Câu ví dụ và script được soạn mới ở mức band 8 đến 9.</p></div><div class="grid">${TOPICS.map((t,i)=>{const n=tSaid(i),k=tScr(i).filter(s=>S.done[s.id]).length;return `<button class="card tpc" data-topic="${i}"><h2>${esc(t.vi)}</h2><p class="en soft">${esc(t.t)}</p><div class="bar"><i style="width:${(n+k)/(t.w.length+4)*100}%"></i></div><p class="soft sm">${n}/${t.w.length} cụm, ${k}/4 script</p></button>`}).join('')}</div>`}
 function topicPage(i){const t=TOPICS[i],ex=[].concat(...(TUNIT[i]||[]).map(n=>unitP(UNITS[n-1])));
  return `<div class="head"><button class="link" data-topic="">Tất cả chủ đề</button><h1>${esc(t.vi)}</h1><p class="en">${esc(t.t)}</p></div>
  <div class="row tact"><button class="btn" data-tlearn="${i}">Học 5 cụm</button><button class="btn ghost" data-tsay="${i}">${ic('mic')}Đọc mẫu câu</button><button class="btn ghost" data-tq="${i}">Tự trả lời</button></div>
  <h2 class="th">Từ và cụm từ</h2>${t.w.map((_,j)=>pRow(P['t'+i+'.'+j])).join('')}
  ${ex.length?`<details class="pr"><summary><span><b>${ex.length} cụm cùng chủ đề trong Lộ trình</b><br><span class="soft sm">Bấm để mở</span></span></summary><div class="in">${ex.map(pRow).join('')}</div></details>`:''}
  <h2 class="th">Mẫu câu</h2>${t.p.map(x=>`<div class="pr"><div class="in pt1"><p class="en ph pat">${esc(x[0])}</p><p class="soft sm">${esc(x[1])}</p><div style="display:flex;margin-top:8px"><p class="en" style="flex:1;font-size:18px">${esc(x[2])}</p>${spk(x[2],'s')}</div><p class="soft">${esc(x[3])}</p></div></div>`).join('')}
- <h2 class="th">Script có sẵn</h2><p class="soft sm" style="margin-bottom:10px">Đọc để quen nhịp, rồi thay chi tiết bằng chuyện của bạn. Khi thi đừng đọc thuộc nguyên bài.</p>${tScr(i).map(scRow).join('')}
- <p class="soft sm" style="margin-top:18px">Chủ đề và nhiều cụm lấy từ: ${t.b.map(n=>esc(TBOOKS[n])).join('; ')}.</p>`}
+ <h2 class="th">Script có sẵn</h2><p class="soft sm" style="margin-bottom:10px">Đọc để quen nhịp, rồi thay chi tiết bằng chuyện của bạn. Khi thi đừng đọc thuộc nguyên bài.</p>${tScr(i).map(scRow).join('')}`}
 /* học 5 cụm mỗi lượt: cụm, câu, ghi âm, rồi điền lại và nói từ tiếng Việt */
 function topicLearn(i){const id='tp'+i,r=S.done[id]||0,ps=TOPICS[i].w.map((_,j)=>P['t'+i+'.'+j]),n=Math.ceil(ps.length/5),g=ps.slice((r%n)*5,(r%n)*5+5);
  run([...g.map(p=>learnQ(p)),...shuf(g).map(Q.gap),...shuf(g).slice(0,3).map(p=>Q.flash(p.xv,plain(p),p))],TOPICS[i].vi,()=>{S.done[id]=r+1;gymEnd()})}
