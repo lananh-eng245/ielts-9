@@ -1,5 +1,5 @@
 /* Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu */
-const C='skynine-18',V='skynine-voice-1';/* V: bộ chấm giọng và giọng đọc, tải một lần rồi dùng lại */
+const C='skynine-19',V='skynine-voice-1';/* V: bộ chấm giọng và giọng đọc, tải một lần rồi dùng lại */
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','app.css','app.js','icon.png','data/units-1.js','data/units-2.js','data/units-3.js','data/units-4.js','data/units-5.js','data/units-6.js','data/advanced.js','data/upgrade.js','data/coach.js','data/say.js','speak.js','voice.js','topics.js','data/topics.js','audio/index.js','data/ideas.js','data/scripts.js','data/bank.js','data/bank-2.js','data/skills.js','data/writing-1.js','data/writing-2.js','data/writing-3.js','data/writing-4.js','writing.js','skills.js','data/program.js','fonts/nunito-latin.woff2','fonts/nunito-vietnamese.woff2','fonts/literata-latin.woff2'])).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.location.origin))return;
