@@ -125,7 +125,61 @@ window.WPHRASE=[
 ["the erosion of","sự mai một, xói mòn","Some fear {the erosion of} local languages as English spreads.","Một số người lo sự mai một của ngôn ngữ địa phương khi tiếng Anh lan rộng."],
 ["be passed down from generation to generation","được truyền từ đời này sang đời khác","These recipes {are passed down from generation to generation} without ever being written.","Những công thức này được truyền từ đời này sang đời khác mà chưa bao giờ được viết ra."],
 ["marginalised groups","nhóm yếu thế","Free legal advice matters most to {marginalised groups}.","Tư vấn pháp lý miễn phí quan trọng nhất với các nhóm yếu thế."],
-["a sense of belonging","cảm giác thuộc về","Newcomers need more than a job; they need {a sense of belonging}.","Người mới đến cần nhiều hơn một công việc; họ cần cảm giác thuộc về."]]}
+["a sense of belonging","cảm giác thuộc về","Newcomers need more than a job; they need {a sense of belonging}.","Người mới đến cần nhiều hơn một công việc; họ cần cảm giác thuộc về."]]},
+{t:"Từ chính xác thay từ quen",g:"Thay cho important, good, bad, big",w:[
+["play a pivotal role in","đóng vai trò then chốt trong","Grandparents {play a pivotal role in} raising children while parents work late.","Ông bà đóng vai trò then chốt trong việc nuôi dạy trẻ khi cha mẹ làm về muộn.","Thay cho be very important for."],
+["yield tangible benefits","mang lại lợi ích thấy rõ","Planting trees along main roads would {yield tangible benefits} within a few summers.","Trồng cây dọc các trục đường chính sẽ mang lại lợi ích thấy rõ chỉ sau vài mùa hè.","Thay cho bring good things."],
+["have a detrimental effect on","có tác động xấu đến","Constant noise can {have a detrimental effect on} children's memory.","Tiếng ồn liên tục có thể tác động xấu đến trí nhớ của trẻ.","Thay cho be bad for."],
+["a considerable proportion of","một phần đáng kể","{A considerable proportion of} household income still goes on rent.","Một phần đáng kể thu nhập hộ gia đình vẫn dành cho tiền thuê nhà.","Thay cho a lot of."],
+["be increasingly aware of","ngày càng ý thức về","Shoppers {are increasingly aware of} where their clothes are made.","Người mua sắm ngày càng ý thức về nơi quần áo của mình được làm ra."],
+["pose a challenge to","đặt ra thách thức cho","An ageing population will {pose a challenge to} every public hospital.","Dân số già sẽ đặt ra thách thức cho mọi bệnh viện công.","Thay cho be a problem for."],
+["be instrumental in","góp phần quyết định vào","Local volunteers {were instrumental in} reopening the library.","Tình nguyện viên địa phương góp phần quyết định vào việc mở lại thư viện."],
+["be of little value","không có mấy giá trị","Advice {is of little value} unless it reaches the people who need it.","Lời khuyên không có mấy giá trị nếu không đến được người cần nó."]]},
+{t:"Task 1: mở bài và overview",g:"Câu nói được với hình nào cũng dùng",w:[
+["over the period shown","trong giai đoạn được nêu","Ticket prices doubled {over the period shown}.","Giá vé tăng gấp đôi trong giai đoạn được nêu."],
+["in terms of","xét về","The table compares four airports {in terms of} size and passenger numbers.","Bảng so sánh bốn sân bay xét về quy mô và số hành khách."],
+["what stands out is","điều nổi bật là","{What stands out is} the steady decline in home cooking.","Điều nổi bật là việc nấu ăn tại nhà giảm đều."],
+["the most striking feature","đặc điểm nổi bật nhất","{The most striking feature} is the gap between the richest and poorest districts.","Đặc điểm nổi bật nhất là khoảng cách giữa các quận giàu nhất và nghèo nhất."],
+["experience an upward trend","có xu hướng tăng","Both exports and wages {experienced an upward trend}.","Cả xuất khẩu lẫn tiền lương đều có xu hướng tăng."],
+["with the exception of","ngoại trừ","Sales fell in every region {with the exception of} the coast.","Doanh số giảm ở mọi vùng, ngoại trừ vùng ven biển."],
+["the reverse was true of","với ... thì ngược lại","Tea became cheaper, while {the reverse was true of} coffee.","Trà rẻ đi, còn cà phê thì ngược lại."],
+["be broken down by","được chia theo","The figures {are broken down by} age and income.","Số liệu được chia theo độ tuổi và thu nhập."]]},
+{t:"Task 1: tả số liệu mức 8.0",g:"Nhịp độ, thứ hạng, khoảng cách",w:[
+["rise steadily","tăng đều","Demand for bicycles {rose steadily} until 2015.","Nhu cầu xe đạp tăng đều cho đến năm 2015."],
+["a marginal increase in","mức tăng rất nhẹ về","There was {a marginal increase in} the number of rural clinics.","Số phòng khám ở nông thôn tăng rất nhẹ."],
+["fall to its lowest point","giảm xuống mức thấp nhất","Attendance {fell to its lowest point} in the winter of 2012.","Số người tham dự giảm xuống mức thấp nhất vào mùa đông 2012."],
+["remain largely unchanged","hầu như không đổi","The price of bread {remained largely unchanged} for a decade.","Giá bánh mì hầu như không đổi suốt mười năm."],
+["more than double","tăng hơn gấp đôi","The number of night flights {more than doubled} in five years.","Số chuyến bay đêm tăng hơn gấp đôi trong năm năm."],
+["be closely followed by","theo sát ngay sau là","Football was the most popular sport, {closely followed by} badminton.","Bóng đá là môn phổ biến nhất, theo sát ngay sau là cầu lông."],
+["lag behind","tụt lại phía sau","Rural areas continued to {lag behind} in internet access.","Vùng nông thôn vẫn tụt lại về khả năng truy cập internet."],
+["be set to","được dự báo sẽ","The city's population {is set to} reach nine million by 2040.","Dân số thành phố được dự báo sẽ đạt chín triệu vào năm 2040."]]},
+{t:"Chủ đề toàn cầu hóa và du lịch",g:"Giao lưu, bản sắc, khách du lịch",w:[
+["an influx of","dòng (người) đổ vào","{An influx of} visitors can double the price of a simple lunch.","Dòng khách đổ về có thể làm giá một bữa trưa đơn giản tăng gấp đôi."],
+["cater to","phục vụ, chiều theo","Old family shops now {cater to} tourists rather than neighbours.","Những cửa hàng gia đình lâu đời nay phục vụ khách du lịch thay vì hàng xóm."],
+["lose its distinctive character","mất đi nét riêng","A street full of global brands soon {loses its distinctive character}.","Một con phố toàn thương hiệu toàn cầu sẽ sớm mất đi nét riêng."],
+["cross-cultural understanding","sự thấu hiểu giữa các nền văn hóa","Student exchanges build {cross-cultural understanding} better than any textbook.","Trao đổi sinh viên giúp các nền văn hóa hiểu nhau tốt hơn mọi sách giáo khoa."],
+["a major source of revenue","nguồn thu lớn","For many islands, diving is {a major source of revenue}.","Với nhiều hòn đảo, lặn biển là nguồn thu lớn."],
+["be driven out of","bị đẩy ra khỏi","Long-term residents {are driven out of} the centre by holiday rentals.","Cư dân lâu năm bị các căn hộ cho thuê du lịch đẩy ra khỏi trung tâm."],
+["at the expense of","với cái giá phải trả là","Hotels should not be built {at the expense of} public beaches.","Không nên xây khách sạn mà đánh đổi bằng bãi biển công cộng."],
+["embrace foreign influences","đón nhận ảnh hưởng nước ngoài","A confident culture can {embrace foreign influences} without forgetting its own songs.","Một nền văn hóa tự tin có thể đón nhận ảnh hưởng nước ngoài mà không quên những bài hát của mình."]]},
+{t:"Chủ đề gia đình và giới trẻ",g:"Nuôi dạy con, tuổi già, thế hệ",w:[
+["the generation gap","khoảng cách thế hệ","Shared hobbies narrow {the generation gap} more quickly than lectures do.","Sở thích chung thu hẹp khoảng cách thế hệ nhanh hơn những bài giảng."],
+["an ageing population","dân số già hóa","{An ageing population} needs more nurses and fewer nurseries.","Dân số già hóa cần nhiều y tá hơn và ít nhà trẻ hơn."],
+["instil a sense of responsibility","hình thành tinh thần trách nhiệm","Caring for a pet can {instil a sense of responsibility} in children.","Chăm một con vật có thể hình thành tinh thần trách nhiệm ở trẻ."],
+["peer pressure","áp lực từ bạn bè","Many teenagers start smoking because of {peer pressure}.","Nhiều thiếu niên bắt đầu hút thuốc vì áp lực từ bạn bè."],
+["during the formative years","trong những năm hình thành nhân cách","Habits built {during the formative years} tend to last.","Thói quen hình thành trong những năm đầu đời thường bền lâu."],
+["be raised by","được nuôi dạy bởi","Children who {are raised by} their grandparents often know more folk stories.","Trẻ được ông bà nuôi dạy thường biết nhiều truyện dân gian hơn."],
+["parental supervision","sự giám sát của cha mẹ","Young children should not go online without {parental supervision}.","Trẻ nhỏ không nên lên mạng khi không có cha mẹ giám sát."],
+["become financially independent","tự lập về tài chính","High rents make it harder to {become financially independent}.","Tiền thuê cao khiến việc tự lập về tài chính khó hơn."]]},
+{t:"Nối ý không cần Firstly",g:"Cách mở câu cho mạch văn mức 8.0",w:[
+["the same is true of","điều này cũng đúng với","Trains are safer than cars, and {the same is true of} buses.","Tàu hỏa an toàn hơn ô tô, và xe buýt cũng vậy."],
+["this is largely because","điều này phần lớn là vì","Few pupils walk to school. {This is largely because} the roads feel unsafe.","Ít học sinh đi bộ đến trường. Phần lớn là vì đường sá có vẻ không an toàn."],
+["a further consideration is","một điều nữa cần cân nhắc là","{A further consideration is} the cost of training new staff.","Một điều nữa cần cân nhắc là chi phí đào tạo nhân viên mới.","Thay cho Moreover."],
+["as far as ... is concerned","xét riêng về","{As far as} safety {is concerned}, night buses are the better choice.","Xét riêng về an toàn, xe buýt đêm là lựa chọn tốt hơn."],
+["in doing so","và nhờ vậy, khi làm thế","Villagers restored the canal and, {in doing so}, brought back the birds.","Dân làng phục hồi con kênh, và nhờ vậy đưa chim chóc trở lại."],
+["even so","dù vậy","The scheme is expensive. {Even so}, it costs less than a new motorway.","Chương trình này tốn kém. Dù vậy, nó vẫn rẻ hơn một đường cao tốc mới."],
+["the result is that","kết quả là","Clinics close early. {The result is that} hospitals fill up at night.","Phòng khám đóng cửa sớm. Kết quả là bệnh viện quá tải về đêm."],
+["for this reason alone","chỉ riêng lý do này","The bridge saves an hour each day, and {for this reason alone} it deserves funding.","Cây cầu tiết kiệm một giờ mỗi ngày, và chỉ riêng lý do này đã đáng được cấp vốn."]]}
 ];
 /* nâng câu: [band 6, band 8 trở lên, dịch, đã nâng ở đâu] */
 window.WUP=[
