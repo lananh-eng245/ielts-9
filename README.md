@@ -21,6 +21,8 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/writing-4.js`: khung bài từng câu cho 13 dạng đề
 - `data/writing-5.js`: đề và cơ sở chọn đáp án cho từng mẹo, từng câu hỏi (cùng thứ tự với `WLESSON`)
 - `data/writing-6.js`: hình cho mọi đề Task 1 trong bài kỹ năng, gợi ý tiếng Việt cho phần Viết thử
+- `data/writing-7.js`: từ cần chú ý (in đậm, đổi màu) trong từng câu mẫu
+- `data/writing-8.js`: 9 bài band 6 được nâng từng câu lên band 8, kèm lý do
 - `writing.js`: các trang Writing, biểu đồ, phòng viết và bộ soát lỗi chạy trên máy người học
 - `app.js`, `app.css`: giao diện, không cần build
 

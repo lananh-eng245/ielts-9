@@ -114,3 +114,5 @@ mark,.ph{color:var(--ox)}mark{background:none;font-weight:700;box-shadow:inset 0
 .fig{margin:10px 0 14px}.fig>.en{font-size:17px;font-weight:700;line-height:1.45;margin-bottom:10px}.pies.one{grid-template-columns:1fr}.pies.one svg{max-width:220px}.flow .em{font-style:normal;font-size:27px;line-height:1.2;display:block;margin:2px 0}
 .goi{margin-bottom:12px}.gy{padding:9px 0;border-top:1px solid var(--line)}.gy:first-child{border-top:0;padding-top:0}.gy .en{font-size:17px;margin-top:3px}
 @media(max-width:620px){.fig .pies.map svg{max-width:270px}.fig .mt{font-size:14px}.fig .flow{grid-template-columns:1fr 1fr;gap:12px}.fig .flow li::after{display:none}}
+.eg,.ms .en,.mpr,.intro .en.say{font-weight:500;color:var(--ink)}.wk{color:inherit;font-weight:inherit;box-shadow:none;text-decoration:underline;text-decoration-color:var(--warn);-webkit-text-decoration-color:var(--warn);text-decoration-thickness:2px;text-underline-offset:4px;background:var(--badb);border-radius:3px}
+.more{border-top:1px solid var(--line)}.more summary{cursor:pointer;font-weight:800;color:var(--pri);padding:14px 0}
