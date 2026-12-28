@@ -23,6 +23,7 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/writing-6.js`: hình cho mọi đề Task 1 trong bài kỹ năng, gợi ý tiếng Việt cho phần Viết thử
 - `data/writing-7.js`: từ cần chú ý (in đậm, đổi màu) trong từng câu mẫu
 - `data/writing-8.js`: 9 bài band 6 được nâng từng câu lên band 8, kèm lý do
+- `data/writing-9.js`: công thức câu, mỗi cách một khung, tô màu theo loại từ
 - `writing.js`: các trang Writing, biểu đồ, phòng viết và bộ soát lỗi chạy trên máy người học
 - `app.js`, `app.css`: giao diện, không cần build
 
