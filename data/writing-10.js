@@ -1,4 +1,4 @@
-/* Unit theo chủ đề của phần Writing. Mỗi unit nối thêm bài vào cuối các mảng sẵn có, nên phải tải sau writing-1 đến writing-9.
+/* Unit nằm trong chapter (WSTAGE[i].un), soạn theo tài liệu Ni gửi. Mỗi unit nối thêm bài vào cuối các mảng sẵn có, nên phải tải sau writing-1 đến writing-9.
    Unit 1: sống và làm việc ở nước ngoài, dạng đề nêu mặt được và mặt mất. Truyện, câu mẫu, bài mẫu đều viết riêng cho app.
    WREAD: bài đọc. p: đoạn, {cụm|nghĩa} bấm vào là hiện nghĩa. sort: [ý, 1 được hoặc 0 mất, vì sao]. find: [nghĩa, đúng, sai, sai, đoạn số]. */
 window.WREAD=[
@@ -34,7 +34,7 @@ WPHRASE.push(
 ["step outside your comfort zone","bước ra khỏi vùng quen thuộc","Young workers learn fastest when they {step outside their comfort zone}.","Người trẻ học nhanh nhất khi bước ra khỏi vùng quen thuộc.","Dùng một lần trong bài là đủ."],
 ["be well worth the effort","rất đáng công","Learning the local language {is well worth the effort}, even for a short stay.","Học tiếng địa phương rất đáng công, dù chỉ ở một thời gian ngắn.","Hợp với câu nêu ý mình ở kết bài."]]});
 /* năm bài kỹ năng: bài, đề và cơ sở, gợi ý viết, từ cần chú ý */
-const add=(l,c,h,k,kw)=>{l.m='u1';WLESSON.push(l);WCTX.push(c);WHINT.push(h);WKEY.push(k);WKEYW.push(kw);return WLESSON.length-1};
+const add=(l,c,h,k,kw)=>{l.m='u';WLESSON.push(l);WCTX.push(c);WHINT.push(h);WKEY.push(k);WKEYW.push(kw);return WLESSON.length-1};
 const v=add({t:"Sau động từ là to hay ing?",g:"Ba nhóm động từ, ba khuôn câu",why:"Viết về chuyện đời sống là gặp ngay enjoy, decide, encourage. Chọn sai dạng của động từ đi sau là lỗi rất dễ thấy, mà chỉ cần nhớ theo ba nhóm là hết.",
 tip:[["Nhóm 1, đi với -ing: enjoy, avoid, consider, risk, mind, give up.","Many newcomers avoid speaking the language because they are afraid of making mistakes.","Nhiều người mới đến tránh nói tiếng địa phương vì sợ mắc lỗi."],
 ["Nhóm 2, đi với to: decide, manage, afford, fail, refuse, hope.","Some graduates cannot afford to live near their workplace.","Một số người mới tốt nghiệp không đủ tiền sống gần chỗ làm."],
@@ -104,7 +104,7 @@ p:[["Should companies {limit night work}?","Tìm câu có một chữ chỉ kh�
 [["Câu 1, thu hẹp: với một số trẻ, ra nước ngoài có thể gây xáo trộn, nhất là năm đầu.","For some children, ... can be ..., particularly ..."],["Câu 2, nói phần đông: phần lớn các em học tiếng và kết bạn nhanh hơn bố mẹ.","In most cases, however, ..."]],
 ["For many newcomers|is harder than","In most cases","can be stressful|especially for"],"For some children|can be unsettling|particularly in|In most cases, however,");
 /* bài mẫu và khung */
-WMODEL.push({k:2,m:'u1',t:"Nêu mặt được và mặt mất",q:WREAD[0].q,
+WMODEL.push({k:2,m:'u',t:"Nêu mặt được và mặt mất",q:WREAD[0].q,
 p:[[["Hiện tượng","For a nurse in Can Tho or an engineer in Hue, a few years in Tokyo or Berlin has become {an ordinary step} in a career."],["Báo hai mặt","The experience usually {pays off} professionally, although the personal price can be higher than most people expect."]],
 [["Mặt được","The clearest advantage is professional."],["Cơ chế","Working in an unfamiliar system {forces people to question} habits that they had never noticed at home, and it gives them a second language along the way."],["Ví dụ","A chef who has trained in a busy Osaka kitchen, for instance, returns with techniques and standards that few local rivals {can match}."],["Thêm một mặt được","Living without family support also {builds confidence}: a person who has found a flat and solved a visa problem alone is rarely frightened by a difficult client."],["Mặt được về tiền","Higher wages matter too, since even modest savings may be enough to start a small business or {support ageing parents}."]],
 [["Quay sang mặt mất","These rewards, however, {come at a cost}."],["Mặt mất thứ nhất","For many newcomers, {the language barrier} turns simple tasks such as seeing a doctor into tests of courage, and the resulting isolation can last for months."],["Mặt mất thứ hai","Meanwhile, life at home goes on without them."],["Ví dụ","Someone who spends their late twenties overseas may miss weddings, illnesses and a grandparent's final years, none of which can be {made up for} later."],["Hệ quả","Even returning can be awkward, because friends have moved on and employers do not always recognise foreign experience."]],
@@ -124,7 +124,7 @@ WT2.push(["dis","Nông thôn","A number of families are giving up city life and 
 ["dis","Du lịch","Many people now rent out a spare room in their home to travellers. Discuss the advantages and disadvantages of doing this.","Nghĩ ba nhóm: chủ nhà, khách, hàng xóm. Thu nhập và gặp người mới so với mất riêng tư, tiếng ồn, giá thuê nhà trong khu tăng."],
 ["dis","Công việc","Some employees are sent by their company to work in another country for a year or two. Discuss the advantages and disadvantages for the employee and the company.","Đề hỏi hai bên: nhân viên và công ty. Mỗi thân bài một phía, nhưng phía nào cũng phải nhắc đủ cả hai bên."]);
 /* bài band 6 để sửa */
-WLIFT.push({k:2,b,m:'u1',t:"Sinh viên ở cùng bố mẹ",
+WLIFT.push({k:2,b,m:'u',t:"Sinh viên ở cùng bố mẹ",
 big:["Hai thân bài liệt kê ý, mỗi ý một câu rồi bỏ.","Khái quát quá tay: all students, always, never.","Lỗi khuôn động từ: enjoy to, help them saving, avoid to."],
 p:[[
 ["Nowadays, {many students live with their parents} when they study at university. There are {advantages and disadvantages} of this.","Câu đầu gần như chép đề, câu hai đề nào cũng dùng được.","For a student in Hanoi or Bangkok, the childhood bedroom is often {the only affordable place to sleep}.","Mở bằng một hình ảnh cụ thể, đúng chủ đề sống cùng bố mẹ."],
@@ -143,8 +143,8 @@ p:[[
 [
 ["In conclusion, there are {many advantages and disadvantages} of living with parents.","Kết bài chưa nói điều gì mới hơn đề.","In conclusion, living with parents {protects students from} debt and poor health, but it can also {shield them from} lessons they will soon need.","Gom hai mặt bằng hai động từ gần nghĩa: protect và shield."],
 ["I think {it depends on each person}.","Bỏ lửng, không nói tùy vào điều gì.","In my view, the arrangement {works best when} parents treat their son or daughter as an adult who shares both the bills and the housework.","Works best when nói rõ điều kiện, vẫn là một nhận định của mình."]]]});
-/* đứng sau Giai đoạn 3: đã hiểu đề, biết cách chấm, viết được thân bài và biết các dạng đề */
-WSTAGE.splice(4,0,{u:1,t:"Unit 1: Sống ở nước ngoài",m:"Sau tháng 5, khoảng 2 đến 3 tuần",f:"Dạng đề nêu mặt được và mặt mất, từ bài đọc tới bài viết trọn vẹn.",
-s:['wr0','wp20','wl'+v,'wl'+(v+1),'wm13','wl'+(v+2),'wl'+(v+3),'wp21','wl'+(v+4),'wf13','wu'+(WLIFT.length-1)],p:[],
+/* nằm trong Chapter 4: đã hiểu đề, biết cách chấm, viết được thân bài và biết các dạng đề */
+(WSTAGE[3].un=WSTAGE[3].un||[]).push({t:"Sống ở nước ngoài",f:"Dạng đề nêu mặt được và mặt mất, từ bài đọc tới bài viết trọn vẹn.",
+s:['wr0','wp20','wl'+v,'wl'+(v+1),'wm13','wl'+(v+2),'wl'+(v+3),'wp21','wl'+(v+4),'wf13','wu'+(WLIFT.length-1)],
 c:"Viết trọn một đề Discuss the advantages and disadvantages, trên 250 từ, đủ hai mặt, mỗi mặt có một người cụ thể."});
 })();
