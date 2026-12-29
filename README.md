@@ -15,10 +15,10 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/scripts.js`: script chạy màn hình, 4 mức
 - `data/bank.js`: ngân hàng câu hỏi Part 1, 2, 3
 - `data/program.js`: lộ trình 18 tháng
-- `data/writing-1.js`: lộ trình Writing (9 chapter), 55 bài kỹ năng (8 bài cuối ở writing-10.js và writing-11.js)
-- `data/writing-2.js`: 184 cụm học thuật, 20 cặp câu band 6 và band 8, 12 ví dụ có thật kèm nguồn
-- `data/writing-3.js`: 16 bài mẫu, 54 đề Task 2, 11 đề Task 1 (số liệu minh họa)
-- `data/writing-4.js`: khung bài từng câu cho 16 kiểu bài
+- `data/writing-1.js`: lộ trình Writing (9 chapter), 60 bài kỹ năng (13 bài cuối ở writing-10.js đến writing-12.js)
+- `data/writing-2.js`: 200 cụm học thuật, 20 cặp câu band 6 và band 8, 12 ví dụ có thật kèm nguồn
+- `data/writing-3.js`: 17 bài mẫu, 57 đề Task 2, 11 đề Task 1 (số liệu minh họa)
+- `data/writing-4.js`: khung bài từng câu cho 17 kiểu bài
 - `data/writing-5.js`: đề và cơ sở chọn đáp án cho từng mẹo, từng câu hỏi (cùng thứ tự với `WLESSON`)
 - `data/writing-6.js`: hình cho mọi đề Task 1 trong bài kỹ năng, gợi ý tiếng Việt cho phần Viết thử
 - `data/writing-7.js`: từ cần chú ý (in đậm, đổi màu) trong từng câu mẫu
@@ -26,6 +26,7 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/writing-9.js`: công thức câu, mỗi cách một khung, tô màu theo loại từ
 - `data/writing-10.js`: unit trong Chapter 4 (sống ở nước ngoài, có bài khoảng 5.5 kèm nhận xét), nối thêm vào các mảng của writing-1 đến writing-9
 - `data/writing-11.js`: unit trong Chapter 6 (bản đồ trước và sau), nối thêm như writing-10
+- `data/writing-12.js`: unit trong Chapter 4 (nguyên nhân và giải pháp, giáo dục)
 - `writing.js`: các trang Writing, biểu đồ, phòng viết và bộ soát lỗi chạy trên máy người học
 - `app.js`, `app.css`: giao diện, không cần build
 
