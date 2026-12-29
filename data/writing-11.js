@@ -122,7 +122,7 @@ p:[[["The maps {below} show a farm {before and after it became a campsite}.","Ch
 ["The orchard {was remained} in the {south-west}.","Remain không có bị động. Vườn cây ở phía đông nam.","On the opposite side of the track, the orchard {remained} in the south-east.","Đúng dạng, đúng vị trí, và neo vào con đường."],
 ["In conclusion, the farm {changed a lot}.","Lặp lại overview. Task 1 không cần kết bài.","",""]]]});
 /* nằm trong Chapter 6, sau khi đã biết từng loại biểu đồ */
-(WSTAGE[5].un=WSTAGE[5].un||[]).push({t:"Bản đồ trước và sau",f:"Đọc hai bản đồ cho đủ ý, rồi viết theo hai cách chia đoạn.",
+(WSTAGE[5].un=WSTAGE[5].un||[]).push({t:"Maps, khu đất trước và sau khi đổi",f:"Đọc hai bản đồ cho đủ ý, rồi viết theo hai cách chia đoạn.",
 s:['wl'+a,'wp'+(WPHRASE.length-1),'wl'+b,'wm14','wm15','wl'+c,'wf14','wu'+(WLIFT.length-1)],
 c:"Viết trọn một đề bản đồ trước và sau trong 20 phút, đủ bốn loại: thay, bỏ, thêm, giữ. Vật nào cũng có vị trí."});
 })();
