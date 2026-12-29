@@ -143,7 +143,8 @@ p:[[
 [
 ["In conclusion, there are {many advantages and disadvantages} of living with parents.","Kết bài chưa nói điều gì mới hơn đề.","In conclusion, living with parents {protects students from} debt and poor health, but it can also {shield them from} lessons they will soon need.","Gom hai mặt bằng hai động từ gần nghĩa: protect và shield."],
 ["I think {it depends on each person}.","Bỏ lửng, không nói tùy vào điều gì.","In my view, the arrangement {works best when} parents treat their son or daughter as an adult who shares both the bills and the housework.","Works best when nói rõ điều kiện, vẫn là một nhận định của mình."]]]});
-WSTAGE.splice(1,0,{u:1,t:"Unit 1: Sống ở nước ngoài",m:"Khoảng 2 đến 3 tuần",f:"Dạng đề nêu mặt được và mặt mất, từ bài đọc tới bài viết trọn vẹn.",
+/* đứng sau Giai đoạn 3: đã hiểu đề, biết cách chấm, viết được thân bài và biết các dạng đề */
+WSTAGE.splice(4,0,{u:1,t:"Unit 1: Sống ở nước ngoài",m:"Sau tháng 5, khoảng 2 đến 3 tuần",f:"Dạng đề nêu mặt được và mặt mất, từ bài đọc tới bài viết trọn vẹn.",
 s:['wr0','wp20','wl'+v,'wl'+(v+1),'wm13','wl'+(v+2),'wl'+(v+3),'wp21','wl'+(v+4),'wf13','wu'+(WLIFT.length-1)],p:[],
 c:"Viết trọn một đề Discuss the advantages and disadvantages, trên 250 từ, đủ hai mặt, mỗi mặt có một người cụ thể."});
 })();
