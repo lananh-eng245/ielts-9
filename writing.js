@@ -27,15 +27,15 @@ const WB=WSTAGE.map((g,i)=>{if(g.s)return g.s.map(wId);const n=i,st=[];WLESSON.f
  WMODEL.forEach((m,x)=>{if(m.m===n)st.push({id:'wm'+x,k:'m',i:x})});WLIFT.forEach((m,x)=>{if(m.m===n)st.push({id:'wu'+x,k:'u',i:x})});return st});
 const WU=WSTAGE.map(g=>(g.un||[]).map(u=>u.s.map(wId))),WS=WB.map((b,i)=>b.concat(...WU[i]));
 const WALL=[].concat(...WS),wNext=()=>WALL.find(s=>!S.done[s.id])||WALL.find(s=>S.done[s.id]<3)||WALL[0];
-const wName=s=>s.k==='r'?'Bài đọc: '+WREAD[s.i].t:s.k==='u'?'Sửa bài band 6: '+WLIFT[s.i].t:s.k==='f'?'Viết theo khung: '+WMODEL[s.i].t:s.k==='l'?WLESSON[s.i].t:s.k==='p'?'Cụm từ: '+WPHRASE[s.i].t:'Bài mẫu: '+WMODEL[s.i].t;
-const wSub=s=>s.k==='r'?WREAD[s.i].g:s.k==='u'?'Task '+WLIFT[s.i].k+', nâng từng câu, mỗi ngày một đoạn':s.k==='f'?'Task '+WMODEL[s.i].k+', từng câu một, từ đề đến bài hoàn chỉnh':s.k==='l'?WLESSON[s.i].g:s.k==='p'?WPHRASE[s.i].g:'Task '+WMODEL[s.i].k+', phân tích từng câu';
-const wIcon=s=>s.k==='r'?'book':s.k==='u'?'swap':s.k==='f'?'pen':s.k==='l'?'bulb':s.k==='p'?'star':'doc';
+const wName=s=>s.k==='e'?'Chấm như giám khảo: '+WEXAM[s.i].t:s.k==='r'?'Bài đọc: '+WREAD[s.i].t:s.k==='u'?'Sửa bài band 6: '+WLIFT[s.i].t:s.k==='f'?'Viết theo khung: '+WMODEL[s.i].t:s.k==='l'?WLESSON[s.i].t:s.k==='p'?'Cụm từ: '+WPHRASE[s.i].t:'Bài mẫu: '+WMODEL[s.i].t;
+const wSub=s=>s.k==='e'?'Task 2, bài khoảng '+WEXAM[s.i].band+' kèm nhận xét từng tiêu chí':s.k==='r'?WREAD[s.i].g:s.k==='u'?'Task '+WLIFT[s.i].k+', nâng từng câu, mỗi ngày một đoạn':s.k==='f'?'Task '+WMODEL[s.i].k+', từng câu một, từ đề đến bài hoàn chỉnh':s.k==='l'?WLESSON[s.i].g:s.k==='p'?WPHRASE[s.i].g:'Task '+WMODEL[s.i].k+', phân tích từng câu';
+const wIcon=s=>s.k==='e'?'flag':s.k==='r'?'book':s.k==='u'?'swap':s.k==='f'?'pen':s.k==='l'?'bulb':s.k==='p'?'star':'doc';
 const wStage=s=>WS.findIndex(a=>a.includes(s));
 const wUnit=s=>{const u=WU[wStage(s)]||[];return u.findIndex(a=>a.includes(s))},wWhere=id=>{const s=WALL.find(x=>x.id===id);if(!s)return'';const u=wUnit(s);return wCh(wStage(s))+(u<0?'':', Unit '+(u+1))};
 const wRow=s=>{const c=S.done[s.id]||0;return `<button class="todo ${c?'done':''}" data-w="${s.id}"><span class="dot">${ic(c?'ok':wIcon(s))}</span><span><b>${esc(wName(s))}</b><span class="soft sm">${esc(wSub(s))}${c?`. Đã học ${c} lần`:''}</span></span><span class="go">${ic('go')}</span></button>`};
 const wUnitBox=(u,a,j,on)=>{const dn=a.filter(x=>S.done[x.id]).length;return `<details class="unit" ${on&&a.includes(wNext())?'open':''}><summary><span><b>Unit ${j+1}: ${esc(u.t)}</b><span class="soft sm">${esc(u.f)}</span></span><span class="pc">${dn}/${a.length}</span></summary><div class="ub"><p class="sm" style="margin-bottom:4px"><b>Xong unit khi:</b> ${esc(u.c)}</p>${a.map(wRow).join('')}</div></details>`};
-function wOpen(s){stopSay();if(s.k==='r')return wRead(s.i);if(s.k==='l')return wLesson(s.i);if(s.k==='p')return wPhrases(s.i);if(s.k==='f')return wFrame(s.i);if(s.k==='u')return wLift(s.i);return wModel(s.i)}
-function wEnd(id,t,line){return()=>{if(/^w[lpmfr]/.test(id))tick3('l');const n=id?S.done[id]=(S.done[id]||0)+1:0;bump(id?12:10);tone([523,659,784]);const nx=wNext();
+function wOpen(s){stopSay();if(s.k==='r')return wRead(s.i);if(s.k==='e')return wJudge(s.i);if(s.k==='l')return wLesson(s.i);if(s.k==='p')return wPhrases(s.i);if(s.k==='f')return wFrame(s.i);if(s.k==='u')return wLift(s.i);return wModel(s.i)}
+function wEnd(id,t,line){return()=>{if(/^w[lpmfre]/.test(id))tick3('l');const n=id?S.done[id]=(S.done[id]||0)+1:0;bump(id?12:10);tone([523,659,784]);const nx=wNext();
  frame(100,`<div class="end">${sky()}<h1>Xong ${esc(t)}</h1><p class="soft">${line||(L&&L.tot?`Đúng ngay lần đầu ${L.right}/${L.tot} câu.`:'')}</p></div>`,`<div class="row"><button class="btn ghost" data-close>Nghỉ</button><button class="btn" id="cn">Bài tiếp theo</button></div>`);$('cn').onclick=()=>wOpen(nx)}}
 
 /* ---------- soát bài: chỉ bắt lỗi theo mẫu, không chấm band ---------- */
@@ -159,6 +159,19 @@ function wRead(i){const R=WREAD[i],o=D['r'+i]||(D['r'+i]={s:[]});
  const fi=R.find.map(x=>{const q=opt('Cụm nào trong đoạn có nghĩa này?',`<p class="say">${esc(x[0])}</p><div class="de"><p class="del">Đoạn ${x[4]}</p><p class="en">${rTxt(R.p[x[4]-1])}</p></div>`,x[1],[x[2],x[3]],null,x[1],true);q.why='Nghĩa: '+x[0]+'.';return q});
  const end={t:'custom',go:next=>{frame(pct(),`<p class="task">Quay lại với ý của bạn</p>${wDe(R.q)}<p style="font-size:18px">Bài đọc có thêm ý nào hay? Sửa hoặc thêm vào bốn ô này. Bạn sẽ dùng chúng khi viết bài ở cuối unit.</p>${box('Vài chữ')}<details class="pr" style="margin-top:14px"><summary><b>Các ý có trong bài đọc</b></summary><div class="in">${[1,0].map(k=>`<p><b>${k?'Mặt được':'Mặt mất'}:</b> ${R.sort.filter(x=>x[1]===k).map(x=>esc(x[0].charAt(0).toLowerCase()+x[0].slice(1))).join(', ')}.</p>`).join('')}</div></details>`,`<button class="btn full" id="nx">Xong</button>`);$('nx').onclick=()=>{kp();next()}}};
  run([pre,rd].concat(shuf(so),fi,end),R.t,wEnd('wr'+i,'bài đọc','Bốn ý của bạn đã lưu trên máy này.'))}
+
+/* ---------- chấm như giám khảo: đọc, đoán mạnh yếu, bắt lỗi, xem nhận xét ---------- */
+function wJudge(i){const E=WEXAM[i],q=WT2[E.b][2],n=words(E.p.map(p=>p.map(x=>nomark(x[0])).join(' ')).join(' '));
+ const es=(c,m)=>`<div class="card" style="margin-top:12px">${E.p.map(p=>`<p class="en mpr">${p.map(x=>c?(m?mk(x[1]):esc(nomark(x[1]))):(m?wkm(x[0]):esc(nomark(x[0])))).join(' ')}</p>`).join('')}</div>`;
+ const wide=()=>document.querySelector('.pi').classList.add('mid');
+ const rd={t:'custom',go:next=>{frame(pct(),`<p><span class="tag">Task 2</span> <span class="tag b6">${n} từ</span></p><h1 style="margin:8px 0">Bạn là giám khảo</h1><p style="font-size:18px">Đọc bài một lượt như người chấm: chỗ nào dễ hiểu, chỗ nào làm bạn khựng lại?</p>${wDe(q)}${es(0,0)}`,`<button class="btn full" id="nx">Đọc xong, bắt đầu chấm</button>`);wide();$('nx').onclick=next}};
+ const ask=(t,a)=>{const o=opt(t,`<details class="pr"><summary><b>Xem lại bài</b></summary><div class="in">${E.p.map(p=>`<p class="en mpr">${p.map(x=>esc(nomark(x[0]))).join(' ')}</p>`).join('')}</div></details>`,a[0],[a[1],a[2]],null,a[0],false);o.why=a[3];return o};
+ const mk2={t:'custom',go:next=>{let c=0;const f=()=>{frame(pct(),`<p class="task">Lỗi nằm ở đâu?</p><div class="seg" style="margin:10px 0">${[[0,'Bản gốc'],[1,'Đã sửa lỗi']].map(z=>`<button data-lc="${z[0]}" aria-selected="${c===z[0]}">${z[1]}</button>`).join('')}</div>${es(c,1)}<p class="note">${c?'Chỉ sửa lỗi, không thêm ý nào. Bài đã dễ đọc hơn hẳn.':'Chỗ gạch cam là lỗi. Thử tự sửa trong đầu rồi mới xem bản đã sửa.'}</p>`,`<button class="btn full" id="nx">Tập bắt từng kiểu lỗi</button>`);wide();document.querySelectorAll('[data-lc]').forEach(b=>b.onclick=()=>{c=+b.dataset.lc;f()});$('nx').onclick=next};f()}};
+ const er=E.er.map((x,j)=>(j%2?Q.fixtype:Q.tap)([x[1],x[2],x[0]+': '+x[3]]));
+ const cm={t:'custom',go:next=>{frame(pct(),`<p class="task">Nhận xét của người chấm</p><p class="bnd"><b>${E.band}</b><span>điểm ước lượng cho cả bài</span></p><div class="steps">${E.cr.map(x=>`<div class="st"><p><b>${esc(x[0])}</b> <span class="tag b6">${x[1]}</span></p><p><b class="okc">Được:</b> ${esc(x[2])}</p><p><b class="wrc">Còn vướng:</b> ${esc(x[3])}</p></div>`).join('')}</div><h2 class="th">Muốn lên 6.5, làm gì trước?</h2><ol class="nxl">${E.next.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p class="soft sm" style="margin-top:14px">Bài và nhận xét được soạn cho app theo tiêu chí chấm công khai, chưa có giám khảo thật chấm.</p>`,`<button class="btn full" id="nx">Lấy bảng tự soát lỗi</button>`);wide();$('nx').onclick=next}};
+ const ck={t:'custom',go:next=>{frame(pct(),`<p class="task">Năm lượt soát trước khi nộp bài</p><p class="soft">Mỗi lượt chỉ tìm một kiểu lỗi. Dùng bảng này cho bài bạn viết ở đề này.</p><div class="steps" style="margin-top:12px">${E.er.map((x,j)=>`<div class="st"><p><b>${j+1}. ${esc(x[0])}</b></p><p>${esc(x[4])}</p></div>`).join('')}</div>`,`<div class="row"><button class="btn ghost" id="mw">Tự viết đề này</button><button class="btn" id="nx">Xong</button></div>`);$('mw').onclick=()=>{fin(1);wRoom([{k:2,b:E.b}])};$('nx').onclick=next}};
+ const fin=w=>{if(w){S.done['we'+i]=(S.done['we'+i]||0)+1;tick3('l');save()}};
+ run([rd,ask('Điểm mạnh rõ nhất của bài này?',E.good),ask('Điều gì kéo điểm xuống nhiều nhất?',E.weak),mk2].concat(er,cm,ck),'Chấm như giám khảo',wEnd('we'+i,'bài chấm','Bài tới của bạn, soát đủ năm lượt rồi mới nộp.'))}
 
 /* ---------- cụm từ ---------- */
 function wPhrases(i){const id='wp'+i,r=S.done[id]||0,g=WPHRASE[i].w.map((_,j)=>P['w'+i+'.'+j]),q=[];
@@ -353,7 +366,7 @@ Object.assign(V,{
 const wItem=v=>v[0]==='m'?{m:+v.slice(1)}:{k:v[0]==='a'?1:2,b:+v.slice(1)};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.sk){S.sk=d.sk;save();return tabTo(d.sk==='w'?'wtoday':'today')}
- if(d.w!==undefined&&/^w[lpmfur]\d+$/.test(d.w))return wOpen({k:d.w[1],i:+d.w.slice(2),id:d.w});if(d.wr)return wRoom([wItem(d.wr)]);
+ if(d.w!==undefined&&/^w[lpmfure]\d+$/.test(d.w))return wOpen({k:d.w[1],i:+d.w.slice(2),id:d.w});if(d.wr)return wRoom([wItem(d.wr)]);
  if(d.wa)return{rec:wRecall,lift:wLifts,plan:wPlan,up:wUp,ex:wEx,fr:wFrames,spot:wSpot,exam:wExam,rand:()=>wRoom([{k:2,b:pick(WT2.map((_,i)=>i))}])}[d.wa]();
  if(d.wg!==undefined){const n=+d.wg;wOpenS=wOpenS===n?-1:n;draw();const el=document.querySelector(`[data-wg="${n}"]`);return el&&el.scrollIntoView({block:'start'})}
  if(d.wy||d.wh!==undefined){if(d.wy)wTy=d.wy;else wPh=+d.wh;const y=scrollY;draw();return scrollTo(0,y)}});

@@ -24,7 +24,7 @@ Trang web: https://lananh-eng245.github.io/ielts-9/
 - `data/writing-7.js`: từ cần chú ý (in đậm, đổi màu) trong từng câu mẫu
 - `data/writing-8.js`: 9 bài band 6 được nâng từng câu lên band 8, kèm lý do
 - `data/writing-9.js`: công thức câu, mỗi cách một khung, tô màu theo loại từ
-- `data/writing-10.js`: unit trong Chapter 4 (sống ở nước ngoài), nối thêm vào các mảng của writing-1 đến writing-9
+- `data/writing-10.js`: unit trong Chapter 4 (sống ở nước ngoài, có bài khoảng 5.5 kèm nhận xét), nối thêm vào các mảng của writing-1 đến writing-9
 - `data/writing-11.js`: unit trong Chapter 6 (bản đồ trước và sau), nối thêm như writing-10
 - `writing.js`: các trang Writing, biểu đồ, phòng viết và bộ soát lỗi chạy trên máy người học
 - `app.js`, `app.css`: giao diện, không cần build
